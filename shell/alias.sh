@@ -2,6 +2,6 @@
 
 alias lah='ls -lah --group-directories-first --color=always'
 alias rm='rm -I --preserve-root'
-alias mv='cp -i'
+alias cp='cp -i'
 alias mv='mv -i'
 alias mkdir='mkdir -p'
