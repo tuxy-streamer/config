@@ -6989,3 +6989,6075 @@ git config --global user.name "tuxystreamer"
 lazygit
 git config --global user.name "tuxy"
 lazygit
+cd .config
+lazygigt
+lazygit
+git add st
+clear
+exit
+cat jellyfin_docker.yml 
+nmtui
+sudo tailscale serve status
+sudo systemctl status tailscaled
+clear
+exit
+tailscale ping homelab
+curl -Iv https://homelab.tailef68e6.ts.net
+resolvectl status
+sudo resolvectl status
+clear
+sudo systemctl is-active NetworkManager
+sudo systemctl is-active systemd-resolved
+sudo systemctl enable --now systemd-resolved
+sudo resolvectl status
+curl -Iv https://homelab.tailef68e6.ts.net
+sudo resolvectl dns tailscale0 100.100.100.100
+sudo resolvectl domain tailscale0 '.ts.net'
+sudo resolvectl domain tailscale0 '~.ts.net'
+sudo resolvectl domain tailscale0 '-.ts.net'
+sudo resolvectl domain tailscale0 '~.tailef68e6.ts.net'
+sudo resolvectl domain tailscale0 '~tailef68e6.ts.net'
+ssh tuxy@100.123.164.83
+exit
+cd Documents
+ls
+cd ..
+ls
+fzf
+clear
+exit
+sudo ntfsfix -d /dev/sda1
+clear
+exit
+clear
+ssh tuxy@100.123.164.83
+exit
+cd .config
+clear
+ls
+lazygit
+git status
+clear
+clear
+git add *
+clear
+git add *
+clear
+lazygit
+clear
+ls
+lazygit
+clear
+ls
+lazygit
+clear
+xit
+exit
+cd .config
+ls
+clear
+ls
+exit
+cd .config
+clear
+ls
+cd st
+clear
+ls
+clear
+ls
+cd patches
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+cd ..
+ls
+clear
+ls
+cd ..
+clear
+ls
+clear
+cd st
+ls
+clear
+ls
+nvim config.def.h
+mv config.def.h ../config.def.h.bak
+cd ..
+ls
+fzf
+rm -rf st
+clear
+clear
+git clone git://git.suckless.org/st
+cd st
+clear
+ls
+clear
+lah
+clear
+lah
+lazygit
+clear
+clear
+git remote rename origin upstream
+git remote rename upstream origin
+clear
+gh repo create
+clear
+lazygit
+clear
+lazygit
+gh repo create
+clear
+ls
+git push -u origin master
+git remote rename origin upstream
+git remote add origin https://github.com/tuxy-streamer/st.git
+git push -u origin master
+clear
+ls
+lazygit
+clear
+ls
+clear
+lah
+clear
+ls
+lah
+clear
+lah
+clear
+ls
+clear
+exit
+touchpad_setup() {     local touchpad="ELAN0787:00 04F3:321A Touchpad";     xinput set-prop "$touchpad" "Synaptics Tap Action" 1 1 1 0 1 3 0;     xinput set-prop "$touchpad" "Synaptics Locked Drags" 1;     xinput set-prop "$touchpad" "Synaptics Two-Finger Scrolling" 1 0;     xinput set-prop "$touchpad" "Synaptics Edge Scrolling" 0 0 0;     xinput set-prop "$touchpad" "Synaptics Scrolling Distance" 90 90;     xinput set-prop "$touchpad" "Synaptics Click Action" 1 2 3;     xinput set-prop "$touchpad" "Device Accel Constant Deceleration" 2.5; }
+gsettings set org.gnome.desktop.interface color-scheme "prefer-dark" &
+dunst &
+otd-daemon &
+syncthing &
+blanket &
+foot --server &
+[[ "$XDG_SESSION_TYPE" == wayland ]] && 	awww-daemon & 	awww img "$HOME"/wallpapers/101010.png
+[[ "$XDG_SESSION_TYPE" == x11 ]] && 	touchpad_setup & 	feh --bg-fill --borderless "$HOME"/wallpapers/101010.png & 	setxkbmap -option caps:escape & 	picom &
+hypridle &
+exit
+cd .config
+ls
+nvim autostart.sh
+cd .cofig
+cd .config
+clear
+ls
+cd shell
+ls
+nvim env.sh 
+exit
+clear
+exit
+cd .config
+clea
+rls
+clear
+ls
+cd st
+clear
+ls
+clear
+clear
+clear
+ls
+clear
+nvim README 
+clear
+ls
+sudo make install
+clear
+exit
+ls
+clear
+ls
+clear
+exit
+exit
+clear
+exit
+ls
+clear
+ls
+exit
+clear
+ls
+exit
+ls
+clear
+exit
+ls
+exit
+clear
+ls
+clear
+exit
+z st
+ls
+nvim config.def.h 
+sudo make clean
+sudo make install
+sudo make clean
+sudo make uninstall
+clear
+sudo make install
+ls
+nvim config.h 
+clear
+lah
+nvim config.h
+clear
+nvim config.def.h
+sudo make clean
+sudo make install
+git pull orgin
+git pull origin
+git pull upstream
+clear
+ls
+clear
+ls
+rm -rf config.h
+clear
+sudo make clean
+sudo make install
+clear
+ls
+lah
+clear
+clear
+ls
+cd st
+clear
+ls
+clear
+exit
+cd st
+clear
+ls
+exit
+clear
+ st
+z st
+nvim
+dash
+clear
+exit
+pacman -S dash
+clear
+sudo pacman -S dash
+clear
+dash
+ls
+clear
+rofi -show ssh
+pacman -Q | grep python
+clear
+exit
+z android
+dua
+sudo pacman -Syu
+ls
+< VERSION
+clear
+cat VERSION
+clear
+ls
+< test.cmd
+clear
+cat test.cmd
+< test.cmd
+ckear
+exit
+< test.mcd
+< test.cmd
+<
+< test
+clear
+< test.cmd
+< test
+man <
+< test
+clear
+exit
+< test.cmd
+< test.cmd
+< test.cmd
+exit
+rm -rf test.cmd
+clear
+lah
+clear
+lah
+clear
+z android
+dua
+clear
+exit
+ssh tuxy@100.123.164.83
+clear
+exit
+rsync /run/media/tuxy/main/documents/* tuxy@100.123.164.83:/home/tuxy/Documents
+clear
+ls
+clear
+ls
+clear
+ls
+z run
+ls
+z main
+ls
+clear
+ls
+rm -rf main\ \(E\)\ -\ Shortcut.lnk 
+clear
+lah
+clear
+ls
+clear
+ls
+cd android/
+ls
+mv motog71_1_1 moto-g71
+cd moto-g71/
+ls
+clear
+ls
+cd crdroid/
+ls
+cd ..
+clear
+ls
+cd evolutionx/
+ls
+cd ..
+clear
+ls
+clear
+ls
+spf
+yazi
+ls
+clear
+ls
+cd ..
+ls
+clear
+ls
+ce ..
+clear
+cd ..
+clear
+ls
+rsync android/* tuxy@100.123.164.83:/home/tuxy/Android
+tldr rsync
+rsync -r android/* tuxy@100.123.164.83:/home/tuxy/Android
+exit
+clear
+exit
+clear
+exit
+mkdir .ssh
+exit
+rsync tuxy@100.123.164.83:/home/tuxy/.ssh/config .ssh/
+cd .ssh/
+ls
+clear
+ls
+clear
+exit
+curl 127.0.0.1:8384
+curl -I 127.0.0.1:8384
+clear
+exit
+sudo ss
+sudo ss -lunpt | grep ':8384'
+clear
+exit
+clear
+ls
+clear
+exit
+sudo ss -lunpt | grep ':8384'
+clear
+	setxkbmap -option caps:escape & \
+	setxkbmap -option caps:escape &
+exit
+ssh homelab
+clear
+exit
+ssh tuxy@100.123.164.83
+clear
+ssh tuxy@100.123.164.83
+rsync .ssh/config tuxy@100.123.164.83:/home/tuxy/.ssh
+ssh tuxy@100.123.164.83
+clear
+cd .ssh
+nvim config 
+clear
+exit
+clear
+exit
+curl -I http://127.0.0.1:8096
+curl -I http://127.0.0.1:8384
+paru -S syncthing
+clear
+sudo systemctl enable --now syncthing@tuxy.service
+clear
+exit
+cd Documents/
+ls
+clear
+exit
+lah
+clear
+lah
+clear
+lah
+rm -rf Documents
+clear
+ls
+exit
+exit
+ls
+cd Documents
+clear
+ls
+exit
+ssh homelab
+clear
+exit
+sudo systemctl status syncthing
+sudo systemctl status syncthing@tuxy.service
+nvim
+nvim
+cler
+aclear
+clear
+ls
+clear
+ls
+cd .config
+ls
+cd neovim
+clear
+ls
+clear
+clear
+cd nvim
+ls
+clear
+ls
+nvim
+clear
+ls
+clear
+ls
+clear
+ls
+exit
+cd .config
+cd qtile
+ls
+nvim
+clear
+exit
+cd /etc
+ls
+nvim hostname
+sudo nano hostname 
+clear
+exit
+ls
+cd ..
+clear
+ls
+exit
+sudo su
+lsblk
+clear
+lsblk
+clear
+lsblk
+clear
+ls
+lsblkc
+clear
+ls
+lsblk
+clear
+exit
+brave
+z main
+ls
+spf
+spf
+pf
+spf
+spf
+clear
+sudo su
+clear
+cd notes
+cd Notes
+clear
+ls
+clear
+lah
+fzf
+clear
+exit
+clear
+ls
+clear
+z notes
+ls
+cd ..
+clear
+ls
+mv notes $HOME/Notes
+sudo mv notes $HOME/Notes
+ls
+clear
+ls
+clear
+exit
+clear
+exit
+cd .config
+ls
+cd nvim
+nvim
+clear
+nvim
+clear
+exit
+nivm
+nvim
+clear
+exit
+clear
+exit
+clear
+xit
+exit
+ssh homelab
+exit
+cat .ssh/config
+ssh homelab
+clear
+ssh homelab
+ssh homelab
+sudo ss -lunpt | grep ':8384'
+sudo ss -lunpt | grep ':5335'
+sudo ss -lunpt | grep ':53'
+sudo ss -lunpt | grep 'pihole'
+sudo ss -lunpt | fzf
+sudo ss -lunpt | grep 'docker'
+clear
+exit
+clear
+exit
+tldr xclip
+xclip -out
+clear
+exit
+exit
+clear
+cat /etc/resolv.conf 
+cat /etc/resolv.conf | xclip
+cat /etc/resolv.conf | xsel --cliboard
+cat /etc/resolv.conf | xsel -clipboard
+cat /etc/resolv.conf | xsel
+cat /etc/resolv.conf | xsel --clipboard
+clear
+sudo ss -lunpt | grep 'docker'
+sudo ss -lunpt | grep 'pihole'
+clear
+exit
+ip addr
+ip addr | fzf
+ip addr | fzf
+clear
+exit
+docker inspect pihole | fzf
+docker inspect pihole
+suod docker inspect pihole
+sudo docker inspect pihole
+sudo docker inspect pihole | fzf
+clear/w
+sudo docker inspect pihole | jq 
+tldr jq
+sudo docker inspect pihole | jq '.'
+clear
+sudo docker inspect pihole | jq '. [0]'
+sudo docker inspect pihole | jq '. [0].NetworkSettings'
+sudo docker inspect pihole | jq '. [0].NetworkSettings.Networks'
+clear
+exit
+docker inspect pihole | jq -r '.[0].NetworkSettings.Networks | to_entries[] |
+"\(.key): \(.value.IPAddress)"'
+sudo docker inspect pihole | jq -r '.[0].NetworkSettings.Networks | to_entries[] |
+"\(.key): \(.value.IPAddress)"'
+clear
+clear
+sudo docker ps -a --filter name=pihole
+ip -4 -j addr show | jq -r '.[] | .addr_info[]? | select(.scope == "global") | .local'
+ip -4 -j addr show | jq -r '.[] | . as $iface |
+  .addr_info[]? |
+  select(.scope == "global") |
+  "\($iface.ifname): \(.local)"'
+sudo docker inspect pihole | jq '.[0] | {
+  network_mode: .HostConfig.NetworkMode,
+  networks: .NetworkSettings.Networks,
+  ports: .NetworkSettings.Ports
+}'
+sudo docker network inspect tuxy_default | jq '.[0] | {
+  name: .Name,
+  driver: .Driver,
+  containers: .Containers
+}'
+sudo docker inspect pihole | jq '.[0] | {
+  state: .State.Status,
+  sandbox_key: .NetworkSettings.SandboxKey,
+  networks: .NetworkSettings.Networks
+}'
+sudo docker inspect pihole | jq '.[0] | {
+  status: .State.Status,
+  running: .State.Running,
+  network_mode: .HostConfig.NetworkMode,
+  networks: .NetworkSettings.Networks,
+  error: .State.Error
+}'
+sudo docker network connect tuxy_default pihole
+sudo ss -lntup '( sport = :53 )'
+ps -fp 894
+sudo virsh net-list --all
+nl -ba pihole_docker.yml | head -30
+nl -ba pihole_docker.yml | head -30
+cler
+exit
+nl -ba pihole_docker.yml | head -30 | xsel -clipboard
+exit
+exit
+nl -ba pihole_docker.yml | head -30 | xsel --clipboard
+exit
+sudo docker inspect pihole | jq -r '.[0].NetworkSettings.Networks | to_entries[] |
+"\(.key): \(.value.IPAddress)"'
+sudo docker port pihoel
+sudo docker port pihole
+sudo virsh net-list --all
+sudo docker inspect pihole | jq '.[0] | {
+  network_mode: .HostConfig.NetworkMode,
+  port_bindings: .HostConfig.PortBindings,
+  networks: .NetworkSettings.Networks
+}'
+clear
+nvim pihole_docker.yml 
+sudo docker compose -f pihole_docker.yml down
+sudo docker compose -f pihole_docker.yml down
+sudo docker compose -f pihole_docker.yml down
+sudo docker ps
+sudo docker kill pihole
+sudo docker compose -f pihole_docker.yml up
+clear
+nvim pihole_docker.yml 
+sudo docker compose -f pihole_docker.yml up
+ping example.com
+sudo docker compose -f pihole_docker.yml up
+clear
+exit
+sudo systemctl status unbound
+sudo docker exec pihole pihole-FTL --config dns.upstreams
+exit
+sudo ss -lntup | grep ':5335'
+dig @172.18.0.1 -p 5335 example.com
+sudo
+clear
+exit
+dig @127.0.0.1 -p 5335 example.com +time=3 +tries=1
+clear
+exit
+dig @127.0.0.1 -p 5335 example.com +time=3 +tries=1
+dig @172.18.0.1 -p 5335 example.com
+sudo grep -R -nE '^[[:space:]]*(interface|port|access-control):'   /etc/unbound/unbound.conf /etc/unbound/unbound.conf.d/
+sudo docker exec pihole pihole-FTL --config dns.upstreams
+dig @127.0.0.1 -p 5335 example.com +time=3 +tries=1
+clear
+dig @127.0.0.1 -p 5335 example.com +time=3 +tries=1
+clear
+dig @172.18.0.1 -p 5335 example.com +time=3 +tries=1
+sudo nft list
+clear
+nft
+clear
+exit
+ls
+fzf
+clear
+ls
+fzf
+ls
+clear
+lah
+clear
+ls
+clear
+sudo systemctl start docker
+clear
+sudo docker ps
+sudo docker ps
+clear
+sudo docker compose -f pihole_docker.yml up
+clear
+sudo docker compose -f pihole_docker.yml up
+clear
+sudo docker ps
+clear
+lah
+clear
+ls
+sudo docker compose -f pihole_docker.yml down
+sudo docker compose -f pihole_docker.yml up
+sudo docker compose -f pihole_docker.yml up
+clear
+sudo docker compose -f pihole_docker.yml up
+clear
+exit
+sudo ss -lntup | grep ':5335'
+sudo docker network inspect tuxy_default | jq '.[0] | {
+  ipam: .IPAM.Config,
+  containers: .Containers
+}'
+dig @172.18.0.1 -p 5335 example.com +time=3 +tries=1
+sudo tcpdump -ni any 'port 5335'
+sudo ufw status verbose
+sudo docker ps -a --filter name=pihole
+sudo docker exec pihole pihole-FTL --config dns.upstreams
+clear
+sudo docker exec pihole pihole-FTL --config dns.upstreams
+dig @172.18.0.1 -p 5335 example.com +time=3 +tries=1
+sudo ss -lntup | grep ':5335'
+sudo docker ps --format 'table {{.Names}}\t{{.Status}}\t{{.Ports}}'
+sudo docker exec pihole sh -c   'command -v dig >/dev/null && dig @172.18.0.1 -p 5335 example.com +time=3 +tries=1'
+dig @172.18.0.1 -p 5335 example.com +time=3 +tries=1
+sudo docker kill pihole
+dig @172.18.0.1 -p 5335 example.com +time=3 +tries=1
+ip -4 addr show docker0
+ip route get 172.18.0.1
+ip -4 addr show
+ip route show
+sudo docker network ls
+ip -4 addr show
+ip route show
+sudo docker network ls
+dig @127.0.0.1 -p 5335 example.com +time=3 +tries=1
+dig @192.168.29.86 -p 5335 example.com +time=3 +tries=1
+dig @172.18.0.1 -p 5335 example.com +tcp +time=3 +tries=1
+sudo grep -R -nE '^[[:space:]]*(interface|access-control|access-control-view|do-udp|do-tcp):' /etc/unbound/
+nvim /etc/unbound/unbound.conf
+sudo nvim /etc/unbound/unbound.conf
+clear
+sudo systemctl restart unbound
+clear
+dig @172.18.0.1 -p 5335 example.com +tcp +time=3 +tries=1
+sudo grep -R -nE '^[[:space:]]*(include:|interface:|access-control:|access-control-view:|access-control-tag:|access-control-tag-action:)' /etc/unbound/
+sudo unbound-checkconf
+sudo nvim /etc/unbound/unbound.conf
+sudo unbound-checkconf
+sudo unbound-checkconf
+sudo grep -R -nE '^[[:space:]]*(include:|interface:|access-control:|access-control-view:|access-control-tag:|access-control-tag-action:)' /etc/unbound/
+clear
+sudo unbound-checkconf && sudo systemctl restart unbound
+dig @172.18.0.1 -p 5335 example.com +time=3 +tries=1
+sudo systemctl status unbound --no-pager -l
+sudo ss -lnup | grep ':5335'
+sudo ss -lntp | grep ':5335'
+dig @172.18.0.1 -p 5335 example.com +time=3 +tries=1
+dig @127.0.0.1 -p 5335 example.com +time=3 +tries=1
+dig @172.18.0.1 -p 5335 example.com +time=3 +tries=1
+sudo journalctl -u unbound --since "5 minutes ago" --no-pager
+clear
+dig @127.0.0.1 -p 5335 example.com +time=3 +tries=1
+dig @172.18.0.1 -p 5335 example.com +time=3 +tries=1
+clear
+sudo cat /etc/unbound/unbound.conf | xsel --clipboard
+sudo pacman -S tcpdump
+clear
+sudo tcpdump -ni any 'host 172.18.0.1 and port 5335'
+ip route get 172.18.0.1
+ip route show table local | grep 172.18
+local 172.18.0.1 dev lo
+ip addr show lo
+ip rule show
+ip route show table all | grep -E '172\.18\.0\.1|local'
+clear
+ip addr show lo
+ip rule show
+ip route show table all | grep -E '172\.18\.0\.1|local'
+clear
+ip addr show lo
+ip route show table all | grep -E '172\.18\.0\.1|local'
+clear
+ip route get 172.18.0.1
+ip route show table local
+ip route show table local type local | grep '172.18.0.1'
+grep -n 'access-control:' /etc/unbound/unbound.conf
+clear
+ip addr show lo
+ip rule show
+ip route show table all | grep -E '172\.18\.0\.1|local'
+dig @172.18.0.1 -p 5335 example.com +time=2 +tries=1
+sudo tcpdump -ni any -vv 'udp port 5335'
+sudo docker compose -f pihole_docker.yml up
+sudo docker compose -f pihole_docker.yml up
+exit
+dig @172.18.0.1 -p 5335 example.com +time=2 +tries=1
+dig @127.0.0.1 -p 5335 example.com +time=2 +tries=1
+dig @127.0.0.1 example.com +time=2 +tries=1
+dig @127.0.0.1 example.com
+clear
+clear
+dig @172.18.0.1 google.com
+dig @172.18.0.1 -p 5335 google.com
+clear
+exit
+docker inspect -f '{{.Name}} mode={{.HostConfig.NetworkMode}} ips={{range .NetworkSettings.Networks}}{{.IPAddress}} {{end}}' $(docker ps -aq)
+sudo docker inspect -f '{{.Name}} mode={{.HostConfig.NetworkMode}} ips={{range .NetworkSettings.Networks}}{{.IPAddress}} {{end}}' $(docker ps -aq)
+docker ps -a
+suod docker ps -a
+sudo docker ps -a
+sudo docker kill kavita jellyfin
+clear
+sudo docker ps -a
+clear
+sudo docker ps
+sudo docker ps -a
+clear
+sudo docker ps
+sudo ss -lntup | grep -E '(:53|:5335)\b'
+sudo docker inspect pihole --format 'NetworkMode={{.HostConfig.NetworkMode}}
+Ports={{json .NetworkSettings.Ports}}
+Networks={{json .NetworkSettings.Networks}}'
+sudo docker network connect tuxy_default pihole
+sudo systemctl stop dnsmasq
+sudo systemctl disable dnsmasq
+sudo pkill dnsmasq
+clear
+xit
+exit
+dig @172.18.0.1 -p 5335 google.com
+exit
+tldr xsel
+cat pihole_docker.yml | xsel --clipboard
+sudo docker exec pihole sh -c 'pihole status'
+sudo docker inspect pihole --format '{{range $name, $net := .NetworkSettings.Networks}}Network={{$name}} IP={{$net.IPAddress}} Gateway={{$net.Gateway}}{{"\n"}}{{end}}'
+dig @127.0.0.1 google.com
+dig @172.18.0.1 google.com
+sudo docker inspect pihole --format 'Ports={{json .HostConfig.PortBindings}}
+Network={{.HostConfig.NetworkMode}}'
+exit
+sudo docker inspect pihole --format '{{json .NetworkSettings.Networks}}'
+sudo docker network connect tuxy_default pihole
+sudo docker inspect pihole --format '{{json .NetworkSettings.Networks}}'
+clear
+dig @172.18.0.1 google.com
+clear
+nvim pihole_docker.yml 
+nvim pihole_docker.yml 
+dig @172.18.0.1 google.com
+clear
+exit
+sudo pacman -Rcns virt-manager
+sudo pacman -Rcns dnsmasq 
+ear
+clear
+ls
+clear
+lah
+nvim pihole_docker.yml 
+clear
+sudo docker kill pihole
+sudo docker compose -f pihole_docker.yml up
+sudo docker ps
+sudo docker compose -f pihole_docker.yml up
+sudo docker compose -f pihole_docker.yml up
+sudo docker compose -f pihole_docker.yml up
+sudo docker compose -f pihole_docker.yml up
+sudo docker compose -f pihole_docker.yml up
+clear
+exi
+exit
+cd .config
+ls
+clear
+ls
+rm -rf bitburner/
+clear
+ls
+lah
+clear
+exit
+paru -S kdenlive
+sudo pacman -S obs
+cd .desktp
+cd .desktop
+ls
+clear
+ls
+dig @172.18.0.1 google.com
+clear
+exit
+dig google.com
+sudo nvim /etc/resolv.conf 
+clear
+sudo systemctl reload systemd-resolved.service 
+cd root
+ls
+clear
+cd /
+ls
+dua
+clear
+lah
+fzf
+clear
+clear
+exit
+fzf
+cd /
+fzf
+virtchd
+tldr virtchd
+clear
+exi
+clear
+xit
+exit
+cd .config
+ls
+clear
+ls
+rm -rf epiphany/
+rm -rf evolution/
+rm -rf fastfetch*
+ls
+fastfetch
+clear
+fastfetch
+free -h
+clear
+exit
+cd .config
+claer
+ls
+clear
+exit
+paru -S brave-bin
+sudo pacman -Ss libgnome-keyring
+sudo pacman -Ss libgnome | grep keyring
+clear
+exit
+z main
+cd emulators
+ls
+cd es-de/
+ls
+lear
+cd ROMS
+cd ROMs
+ls
+clear
+ls
+fzf
+clear
+ls 
+clear
+find . | grep -E '.txt'
+find . | grep -v '.txt'
+find . | grep -v '.txt' | grep -v '.nsp'
+find . -type f | grep -v '.txt' | grep -v '.nsp'
+find . -type f | grep -v '.txt' | grep -v '.nsp' | grep -v 'ps2'
+find . -type f | grep -v '.txt' | grep -v '.nsp' | grep -v 'bios'
+find . -type f | grep -v '.txt' | grep -v '.nsp' | grep -v 'bios' | grep -v 'ports'
+cd neogeocdjp/
+ls
+rm -rf metal-slug.chd 
+clear
+exit
+nvim
+xit
+exit
+exit
+pkill steam
+clear
+steam
+clear
+steam
+clear
+pkill steam
+steam
+clear
+exit
+nvim
+nvim
+nvim
+free -h
+clear
+exit
+sudo docker remove kavita jellyfin
+sudo docker remove kavita jellyfin
+clear
+exit
+sudo systemctl start docker
+sudo docker ps
+sudo docker ps
+clear
+ls
+sudo docker compose -f pihole_docker.yml up
+sudo docker compose -f pihole_docker.yml up
+exit
+sudo pacman -S dmenu
+clear
+exit
+cd .config
+sl
+ls
+dmenu -run
+dmenu
+tldr dmenu
+dmenu_run
+clear
+exit
+paru -S xrandr
+paru -Ss xrandr
+sudo pacman -Ss xrandr
+sudo pacman -S xorg xorg-apps
+clear
+exit
+paru -Rcns dmenu
+rofi-theme-selector 
+rofi-theme-selector 
+rofi-theme-selector 
+clear
+cd .config
+ls
+cd rofi
+clear
+ls
+nvim config.rasi 
+exit
+sudo brightnessctl -s 50%
+paru -S brightnessctl -s 50%
+paru -S brightnessctl
+clear
+tldr brightnessctl
+sudo brightnessctl set 50%
+clear
+exit
+ssh homelab
+clear
+ssh homelab
+paru -Ss mpris
+sudo pacman -S python-mpris2
+pacman -Ss mpris
+sudo pacman -S mpd-mpris mpv
+sudo pacman -S yt-dlp
+clear
+exit
+mpv https://www.youtube.com/watch?v=3EKV0oNN1Ak
+clear
+exit
+xclip --output
+xclip out
+xsel output
+xsel -o --cipboard
+tldr xsel
+xsel --output --primary
+xsel --output --clipboard
+clear
+exit
+mpv
+clear
+clear
+mpv $(xsel --output --cliboard)
+mpv "$(xsel --output --cliboard)"
+clear
+xsel --output --clipboard
+mpv $(xsel --output --clipboard
+mpv $(xsel --output --clipboard)
+clear
+mpv $(xsel --output --clipboard)
+clear
+sudo brightnessctl set 100%
+exit
+exit
+time mpv https://www.youtube.com/watch?v=1V1ZrKOeXic
+clear
+time mpv https://www.youtube.com/watch?v=1V1ZrKOeXic
+mpv https://www.youtube.com/watch?v=1V1ZrKOeXic
+mpv https://www.youtube.com/watch?v=1V1ZrKOeXic
+clear
+clear
+clear
+mpv https://www.youtube.com/watch?v=1V1ZrKOeXic
+time mpv https://www.youtube.com/watch?v=1V1ZrKOeXic
+clear
+exit
+time mpv --profile=1080p https://www.youtube.com/watch?v=1V1ZrKOeXic
+yt-dlp -U
+clear
+exit
+mpv --profile=1080p --ytdl-raw-options=cookies-from-browser=firefox "https://www.youtube.com/watch?v=1V1ZrKOeXic"
+yt-dlp -v -f "bestvideo[height<=1080]+bestaudio/best" "https://www.youtube.com/watch?v=1V1ZrKOeXic"
+ls
+clear
+ls
+clear
+fzf
+clear
+exit
+clear
+yt-dlp -v -g "https://www.youtube.com/watch?v=1V1ZrKOeXic"
+clear
+time yt-dlp -v -g "https://www.youtube.com/watch?v=1V1ZrKOeXic"
+clear
+exit
+mpv https://www.youtube.com/watch?v=1V1ZrKOeXic
+clear
+exit
+mpv
+clear
+mpv test
+clear
+exit
+mpv --no-config --ytdl=yes   --script-opts=ytdl_hook-try_ytdl_first=yes   'https://www.youtube.com/watch?v=1V1ZrKOeXic'
+time mpv https://www.youtube.com/watch?v=1V1ZrKOeXic
+clear
+time yt-dlp -g "YOUR_YOUTUBE_URL"
+clear
+time yt-dlp -g https://www.youtube.com/watch?v=1V1ZrKOeXic
+time mpv https://www.youtube.com/watch?v=1V1ZrKOeXic
+clear
+clear
+time yt-dlp -g https://www.youtube.com/watch?v=1V1ZrKOeXic
+clear
+time yt-dlp -g https://www.youtube.com/watch?v=1V1ZrKOeXic
+yt-dlp --version
+yt-dlp -v -F 'https://www.youtube.com/watch?v=1V1ZrKOeXic'
+yt-dlp --version
+yt-dlp -v -F 'https://www.youtube.com/watch?v=1V1ZrKOeXic'
+mpv -v --no-config   --script-opts=ytdl_hook-try_ytdl_first=yes   'https://www.youtube.com/watch?v=1V1ZrKOeXic'
+clear
+mpv -v --no-config   --script-opts=ytdl_hook-try_ytdl_first=yes   'https://www.youtube.com/watch?v=1V1ZrKOeXic'
+clear
+mpv --no-config   --ytdl-raw-options=cookies-from-browser=librewolf   'https://www.youtube.com/watch?v=1V1ZrKOeXic'
+mpv --no-config   --ytdl-raw-options=cookies-from-browser=firefox   'https://www.youtube.com/watch?v=1V1ZrKOeXic'
+mpv -v --no-config 'https://www.youtube.com/watch?v=1V1ZrKOeXic'
+clear
+exit
+mpv -v --no-config 'https://www.youtube.com/watch?v=1V1ZrKOeXic'
+mpv 'https://www.youtube.com/watch?v=1V1ZrKOeXic'
+clear
+exit
+mpv 'https://www.youtube.com/watch?v=1V1ZrKOeXic'
+mvp https://www.youtube.com/watch?v=IJrzGFeSzPc
+mpv https://www.youtube.com/watch?v=IJrzGFeSzPc
+clear
+exit
+mpv --show-profile=1080p
+ytdl-format=best[height<=1080]
+clear
+exit
+clear
+mpv https://www.youtube.com/watch?v=IJrzGFeSzPc
+clear
+exit
+mpv --profile=1080p -v   'https://www.youtube.com/watch?v=1V1ZrKOeXic' 2>&1 | grep -Ei '403|forbidden|error|ytdl|ffmpeg'
+sudo pacman -S alacritty
+alacritty 
+mpv --profile=1080p -v   'https://www.youtube.com/watch?v=1V1ZrKOeXic' 2>&1 | grep -Ei '403|forbidden|error|ytdl|ffmpeg'
+clear
+mpv --profile=1080p 'https://www.youtube.com/watch?v=1V1ZrKOeXic' 2>&1 | grep -Ei '403|forbidden|error|ytdl|ffmpeg'
+mpv --no-config   --ytdl-raw-options=force-ipv4=   'https://www.youtube.com/watch?v=1V1ZrKOeXic'
+clear
+exit
+mpv https://www.youtube.com/watch?v=4BFKLctoTu4
+clear
+yt-dlp --help
+tldr yt-dlp 
+clear
+exit
+mpv https://www.youtube.com/watch?v=TJz0bOlCUww
+yt-dlp -v -f 251 -o /dev/null   "https://www.youtube.com/watch?v=TJz0bOlCUww"
+clear
+exit
+mpv --no-config --ytdl-format='best'   'https://www.youtube.com/watch?v=TJz0bOlCUww'
+yt-dlp -4 -f 18   "https://www.youtube.com/watch?v=TJz0bOlCUww"   -o /dev/null
+mpv --no-config   --ytdl-raw-options=force-ipv4=   --stream-lavf-o=protocol_whitelist=https,tls,tcp   "https://www.youtube.com/watch?v=TJz0bOlCUww"
+yt-dlp -f 18 -o -   "https://www.youtube.com/watch?v=TJz0bOlCUww" | mpv -
+wyt-dlp --cookies-from-browser chromium -f 18   "https://www.youtube.com/watch?v=TJz0bOlCUww"   -o /dev/null
+yt-dlp --cookies-from-browser chromium -f 18   "https://www.youtube.com/watch?v=TJz0bOlCUww"   -o /dev/null
+yt-dlp --cookies-from-browser brave -f 18   "https://www.youtube.com/watch?v=TJz0bOlCUww"   -o /dev/null
+yt-dlp --cookies-from-browser firefox -f 18   "https://www.youtube.com/watch?v=TJz0bOlCUww"   -o /dev/null
+find ~/.librewolf -name cookies.sqlite 2>/dev/null
+yt-dlp --cookies-from-browser "firefox:/home/tuxy/.librewolf/xxxxxxxx.default-release"   -f 18   "https://www.youtube.com/watch?v=TJz0bOlCUww"   -o /dev/null
+claer
+clear
+ls
+cd .config
+ls
+cd librewolf
+ls
+cd librewolf/
+ls
+clear
+lah
+yt-dlp --cookies-from-browser "firefox:/home/tuxy/.config/librewolf/librewolf/4zoqxnca.default"   -f 18   "https://www.youtube.com/watch?v=TJz0bOlCUww"   -o /dev/null
+yt-dlp --cookies-from-browser "firefox:/home/tuxy/.config/librewolf/librewolf/4zoqxnca.default"   -f 18   "https://www.youtube.com/watch?v=TJz0bOlCUww"   -o /dev/null
+cd default
+cd 4zoqxnca.default/
+ls
+clear
+ls
+cd ..
+lah
+cd 95v8sppd.default-default/
+ls
+cd ..
+yt-dlp --cookies-from-browser "firefox:/home/tuxy/.config/librewolf/librewolf/95v8sppd.default-.default"   -f 18   "https://www.youtube.com/watch?v=TJz0bOlCUww"   -o /dev/null
+yt-dlp --cookies-from-browser "firefox:/home/tuxy/.config/librewolf/librewolf/95v8sppd.default-default"   -f 18   "https://www.youtube.com/watch?v=TJz0bOlCUww"   -o /dev/null
+clear
+mpv --no-config   --ytdl-raw-options=cookies-from-browser="firefox:/home/tuxy/.config/librewolf/librewolf/95v8sppd.default-default"   "https://www.youtube.com/watch?v=TJz0bOlCUww"
+clear
+mpv --no-config   --ytdl-raw-options=cookies-from-browser="firefox:/home/tuxy/.config/librewolf/librewolf/95v8sppd.default-default"   "https://www.youtube.com/watch?v=TJz0bOlCUww"
+cd .config
+ls
+clear
+ls
+cd mpv
+ls
+nvim mpv.conf 
+clear
+exit
+clear
+nvim .config/mpv/mpv.conf 
+clear
+ls
+cat .config/mpv/mpv.conf 
+clear
+exit
+/usr/bin/time -f '\nTotal startup-to-exit time: %e seconds' mpv --no-config   --ytdl-raw-options=cookies-from-browser="firefox:/home/tuxy/.config/librewolf/librewolf/95v8sppd.default-default"   --profile=fast   --ytdl-format='bestvideo[height<=?1080]+bestaudio/best'   --msg-level=all=v   'https://www.youtube.com/watch?v=TJz0bOlCUww'
+time -f '\nTotal startup-to-exit time: %e seconds' mpv --no-config   --ytdl-raw-options=cookies-from-browser="firefox:/home/tuxy/.config/librewolf/librewolf/95v8sppd.default-default"   --profile=fast   --ytdl-format='bestvideo[height<=?1080]+bestaudio/best'   --msg-level=all=v   'https://www.youtube.com/watch?v=TJz0bOlCUww'
+time
+clear
+time -f
+time '\nTotal startup-to-exit time: %e seconds' mpv --no-config   --ytdl-raw-options=cookies-from-browser="firefox:/home/tuxy/.config/librewolf/librewolf/95v8sppd.default-default"   --profile=fast   --ytdl-format='bestvideo[height<=?1080]+bestaudio/best'   --msg-level=all=v   'https://www.youtube.com/watch?v=TJz0bOlCUww'
+clear
+exit
+SECONDS=0
+mpv --profile=1080 'https://www.youtube.com/watch?v=TJz0bOlCUww'
+echo "$SECONDS seconds"
+SECONDS=0
+mpv --profile=1080p 'https://www.youtube.com/watch?v=TJz0bOlCUww'
+echo "$SECONDS seconds"
+SECONDS=0
+mpv --profile=720 'https://www.youtube.com/watch?v=TJz0bOlCUww'
+echo "Total time: $SECONDS seconds"
+SECONDS=0
+mpv --profile=720p 'https://www.youtube.com/watch?v=TJz0bOlCUww'
+echo "Total time: $SECONDS seconds"
+SECONDS=0mpv --profile=fast   --ytdl-raw-options=cookies-from-browser="firefox:/home/tuxy/.config/librewolf/librewolf/95v8sppd.default-default"   --ytdl-format='best[height<=720]/best'   'https://www.youtube.com/watch?v=TJz0bOlCUww'echo "$SECOND"
+mpv --profile=fast
+clear
+mpv --profile=fast   --ytdl-raw-options=cookies-from-browser="firefox:/home/tuxy/.config/librewolf/librewolf/95v8sppd.default-default"   --ytdl-format='best[height<=720]/best'   'https://www.youtube.com/watch?v=TJz0bOlCUww'
+nvim .config/mpv/mpv.conf
+clear
+SECONDS=0
+mpv --profile=fast   --ytdl-raw-options=cookies-from-browser="firefox:/home/tuxy/.config/librewolf/librewolf/95v8sppd.default-default"   --ytdl-format='best[height<=720]/best'   'https://www.youtube.com/watch?v=TJz0bOlCUww'
+echo "Test 1: $SECONDS seconds"
+SECONDS=0
+mpv --profile=fast   --ytdl-raw-options=cookies-from-browser="firefox:/home/tuxy/.config/librewolf/librewolf/95v8sppd.default-default"   --ytdl-format='bestvideo[height<=720]+bestaudio/best'   'https://www.youtube.com/watch?v=TJz0bOlCUww'
+echo "Test 2: $SECONDS seconds"
+clear
+SECONDS=0
+mpv --profile=fast   --ytdl-raw-options=cookies-from-browser="firefox:/home/tuxy/.config/librewolf/librewolf/95v8sppd.default-default"   --ytdl-format='bestvideo[height=720]+bestaudio/best'   'https://www.youtube.com/watch?v=TJz0bOlCUww'
+echo "$SECONDS seconds"
+yt-dlp --cookies-from-browser "firefox:/home/tuxy/.config/librewolf/librewolf/95v8sppd.default-default"   -F 'https://www.youtube.com/watch?v=TJz0bOlCUww'
+clear
+SECONDS=0
+mpv --profile=fast   --ytdl-raw-options=cookies-from-browser="firefox:/home/tuxy/.config/librewolf/librewolf/95v8sppd.default-default"   --ytdl-format=18   'https://www.youtube.com/watch?v=TJz0bOlCUww'
+echo "Format 18: $SECONDS seconds"
+yt-dlp --cookies-from-browser "firefox:/home/tuxy/.config/librewolf/librewolf/95v8sppd.default-default"   --extractor-args 'youtube:player_client=web'   -F 'https://www.youtube.com/watch?v=TJz0bOlCUww'
+~ > SECONDS=0
+mpv --profile=fast   --ytdl-raw-options=cookies-from-browser="firefox:/home/tuxy/.config/librewolf/librewolf/95v8sppd.default-default"   --ytdl-format=18   'https://www.youtube.com/watch?v=TJz0bOlCUww'
+echo "Format 18: $SECONDS seconds"
+● Video  --vid=1  (h264 640x360 30 fps) [default]
+● Audio  --aid=1  (aac 2ch 44100 Hz 96 kbps) [default]
+File tags:
+ Date: 20260214
+ Uploader: Kimmy
+ Channel_URL: https://www.youtube.com/channel/UCrom0EBdPndCyc7al_cXj3Q
+Using hardware decoding (vulkan).
+AO: [pipewire] 44100Hz stereo 2ch floatp
+VO: [gpu-next] 640x360 vulkan[nv12]
+AV: 00:00:00 / 00:06:33 (0%) A-V:  0.000 Cache: 34s/3MB
+Exiting... (Quit)
+Format 18: 18 seconds
+~ > yt-dlp --cookies-from-browser "firefox:/home/tuxy/.config/librewolf/librewolf/95v8sppd.default-default"   --extractor-args 'youtube:player_client=web'   -F 'https://www.youtube.com/watch?v=TJz0bOlCUww'
+Extracting cookies from firefox
+Extracted 343 cookies from firefox
+[youtube] Extracting URL: https://www.youtube.com/watch?v=TJz0bOlCUww
+[youtube] TJz0bOlCUww: Downloading webpage
+[youtube] TJz0bOlCUww: Downloading player 096efeec-main
+[youtube] [jsc:deno] Solving JS challenges using deno
+[info] Available formats for TJz0bOlCUww:
+ID  EXT   RESOLUTION FPS CH │  FILESIZE  TBR PROTO │ VCODEC      ACODEC    ASR MORE INFO
+─────────────────────────────────────────────────────────────────────────────────────────
+sb3 mhtml 48x27        0    │                mhtml │ images                    storyboard
+sb2 mhtml 80x45        0    │                mhtml │ images                    storyboard
+sb1 mhtml 160x90       0    │                mhtml │ images                    storyboard
+sb0 mhtml 320x180      0    │                mhtml │ images                    storyboard
+18  mp4   640x360     30  2 │  23.41MiB 499k https │ avc1.42001E mp4a.40.2 44k 360p
+~ >
+clear
+yt-dlp   --cookies-from-browser "firefox:/home/tuxy/.config/librewolf/librewolf/95v8sppd.default-default"   --extractor-args 'youtube:player_client=web_embedded'   -F 'https://www.youtube.com/watch?v=TJz0bOlCUww'
+clear
+exit
+yt-dlp   --cookies-from-browser "firefox:/home/tuxy/.config/librewolf/librewolf/95v8sppd.default-default"   --extractor-args 'youtube:player_client=web_embedded'   -F 'https://www.youtube.com/watch?v=TJz0bOlCUww'
+mpv --profile=fast   --ytdl-raw-options=cookies-from-browser="firefox:/home/tuxy/.config/librewolf/librewolf/95v8sppd.default-default",extractor-args="youtube:player_client=web_embedded"   --ytdl-format='bestvideo[height<=?720]+bestaudio/best'   'https://www.youtube.com/watch?v=TJz0bOlCUww'
+mpv https://www.youtube.com/watch?v=1gW016TTpOg
+nvim
+SECONDS=0
+mpv https://www.youtube.com/watch?v=1gW016TTpOg
+echo "$SECONDS"
+clear
+exit
+pkill steam
+clear
+sudo ntfsfix -d /dev/sda1
+steam
+cd /run/media/tuxy/main
+lsc
+ls
+cd ..
+rm -rf main
+sudo rm -rf main
+cd main
+clear
+mpv --profile=1080p https://www.youtube.com/watch?v=1V1ZrKOeXic
+clear
+exit
+free -h
+clear
+nvim
+ssh homelab
+nvim
+nvim
+clear
+nvim
+clear
+nvim
+clear
+nvim config.py
+pk8ill steam
+pkill steam
+rm -rf main
+rm -rf /run/media/tuxy/main
+pkill cs2
+z main
+cd /run/media/tuxy
+ls
+sudo ntfsfix -d /dev/sda1
+	setxkbmap -option caps:escape &
+steam
+clear
+steam
+download_esde(){ local api_url; local api_json;  api_url="https://gitlab.com/api/v4/projects/es-de%2Femulationstation-de/releases/permalink/latest"; api_json=$(curl -sfL "$api_url");  echo "$api_json"; }
+download_es-de
+clear
+download_esde 
+clear
+exit
+download_esde | nvim
+download_esde
+clear
+exit
+z emulators
+ls
+./update.sh
+sudo chmod +x update.sh 
+./update.sh 
+clear
+./update.sh 
+./update.sh 
+./update.sh | jq
+./update.sh | jq {. asset}
+./update.sh | jq '. asset'
+tldr jq
+./update.sh | jq '.[] asset'
+./update.sh | jq '. download'
+clear
+exit
+./update.sh | jq '.'
+./update.sh | jq '.'
+clear
+z emulators
+./update.sh | jq '.'
+./update.sh | bat
+./update.sh | jq | bat
+clear
+./upadate.sh | jq '.[]'
+./upadate.sh | jq '.[]'
+./update.sh | jq '.[]'
+./update.sh | jq '.[0]'
+./update.sh | jq '.[1]'
+./update.sh | jq '.[2]'
+./update.sh | jq '.[5]'
+./update.sh | jq '.[9]'
+./update.sh | jq '.[20]'
+./update.sh | jq '.[-2]'
+clear
+./update.sh | jq '.[]'
+./update.sh | jq '.[]' | fzf
+./update.sh | jq '.[1]'
+./update.sh | jq '.name'
+./update.sh | jq '.' | fzf
+./update.sh | jq '.evidences' | fzf
+./update.sh | jq '.evidences'
+./update.sh | jq '.' | fzf
+./update.sh | jq '.' | fzf
+z emulators
+./update.sh | jq | fzf
+./update.sh | jq
+./update.sh | jq '.[] | keys'
+./update.sh | jq '.[] | keys'
+clear
+	api_url="https://gitlab.com/api/v4/projects/es-de%2Femulationstation-de/releases/permalink/latest"
+	api_json=$(curl -sfL "$api_url")
+api_json
+curl -sfL "$api_url"
+echo $api_url
+echo $api_json
+clear
+exit
+sudo docker ps
+sudo systemctl start docker
+sudo docker compose -f pihole_docker.yml up
+sudo docker compose -f pihole_docker.yml up
+	api_url="https://gitlab.com/api/v4/projects/es-de%2Femulationstation-de/releases/permalink/latest"
+curl api_url
+curl api_url
+ping google.com
+clear
+ping google.com
+curl api_url
+curl api_url
+API_URL="https://gitlab.com/api/v4/projects/es-de%2Femulationstation-de/releases/permalink/latest"
+DOWNLOAD_URL=$(curl -fsSL "$API_URL" | jq -r '.assets.links[] | select(.name | endswith(".AppImage")) | .direct_asset_url' | head -n 1)
+curl -sSI "$API_URL" | grep -iE 'HTTP/|retry-after|ratelimit'
+curl -sSI "$API_URL" | grep -iE 'HTTP/|retry-after|ratelimit'
+clear
+exit
+API_URL="https://gitlab.com/api/v4/projects/es-de%2Femulationstation-de/releases/permalink/latest"
+curl -sSI "$API_URL" | grep -iE 'HTTP/|retry-after|ratelimit'
+curl -sSI "$API_URL" | grep -iE 'HTTP/|retry-after|ratelimit'
+API_URL="https://gitlab.com/api/v4/projects/es-de%2Femulationstation-de/releases/permalink/latest"
+curl -sSI "$API_URL" | grep -iE 'HTTP/|retry-after|ratelimit'
+curl -sSI "$API_URL" | grep -iE 'HTTP/|retry-after|ratelimit'
+curl -sSI "$API_URL" | grep -iE 'HTTP/|retry-after|ratelimit'
+curl -sSI "$API_URL" | grep -iE 'HTTP/|retry-after|ratelimit'
+curl -sSI "$API_URL" | grep -iE 'HTTP/|retry-after|ratelimit'
+curl -sSI "$API_URL" | grep -iE 'HTTP/|retry-after|ratelimit'
+curl -sSI "$API_URL" | grep -iE 'HTTP/|retry-after|ratelimit'
+	api_url="https://gitlab.com/api/v4/projects/es-de%2Femulationstation-de/releases/permalink/latest"
+	api_json=$(curl -sfL "$api_url")
+	echo "$api_json"
+api_json
+jq $api_json
+$api_json | jq '.[] | key'
+$api_json | jq '.[] | keys'
+tldr jq
+man jq
+$api_json | jq 'keys'
+clear
+echo $api_json | jq 'keys'
+echo $api_json | jq '.assets |keys'
+echo $api_json | jq '.assets | .links'
+echo $api_json | jq '.assets | .links'
+	download_url=$(echo "$api_json" | jq -r '.assets.links[] | select(.name | endswith(".AppImage")) | .direct_asset_url' | head -n 1)
+echo $download_url
+	download_url=$(echo "$api_json" | jq -r '.assets.links[] | select(.name | endswith(".AppImage")) | .direct_asset_url')
+clear
+	download_url=$(echo "$api_json" | jq -r '.assets.links[] | select(.name | endswith(".AppImage")')
+	download_url=$(echo "$api_json" | jq -r '.assets.links[] | select(.name | endswith(".AppImage"))')
+echo $download_url
+clear
+exit
+API_URL="https://gitlab.com/api/v4/projects/es-de%2Femulationstation-de/releases/permalink/latest"
+DOWNLOAD_URL=$(curl -fsSL "$API_URL" | jq -r '.assets.links[] | select(.name | endswith(".AppImage")) | .direct_asset_url' | head -n 1)
+echo $DOWNLOAD_URL 
+echo $DOWNLOAD_URL 
+z emulators
+./update.sh 
+echo $download_url
+clear
+	api_url="https://gitlab.com/api/v4/projects/es-de%2Femulationstation-de/releases/permalink/latest"
+	api_json=$(curl -sfL "$api_url")
+	download_url=$(echo "$api_json" | jq -r '.assets.links[] | select(.name | endswith("64.AppImage")) | .direct_asset_url' | head -n 1)
+	echo "$download_url"
+clear
+curl -sSI "$API_URL" | grep -iE 'HTTP/|retry-after|ratelimit'
+curl -sSI "$API_URL" | grep -iE 'HTTP/|retry-after|ratelimit'
+curl -sSI "$API_URL" | grep -iE 'HTTP/|retry-after|ratelimit'
+curl -sSI "$api_url" | grep -iE 'HTTP/|retry-after|ratelimit'
+clear
+exit
+find
+clear
+basename
+clear
+where
+whcih
+clear
+exit
+nvim
+exit
+exit
+exit
+tldr curl
+man curl
+man jq
+z emulators
+./upate
+./update.sh 
+ls
+clear
+ls
+chmod +x "es-de.AppImage"
+ls
+lah
+exit
+cd /run/media
+ls
+clear
+ls
+cd tuxy
+clear
+ls
+cd mainc
+clear
+ls
+cd main
+clear
+ls
+clear
+ls
+lah
+clear
+ls
+lah
+clear
+lah
+clear
+ls
+lah
+cd emulators
+clear
+lha
+clear
+lah
+cd es-de
+clear
+lah
+cd Emulators
+clear
+ls
+clear
+lah
+cd ..
+clear
+ls
+lah
+clear
+ls
+clear
+lah
+cd .config
+clear
+ls
+lah
+clear
+cd ..
+clear
+lah
+cd downloaded_media/
+ls
+clear
+lha
+lah
+cd emualtors
+lah
+cd emulators/
+ls
+cd ..
+cd ..
+clear
+lah
+nvim portable.txt 
+nvim README.md 
+clear
+lah
+./launch.sh 
+clear
+nvim launch.sh 
+clear
+lah
+clear
+lah
+nvim launch.sh 
+clear
+lah
+cd Emulators
+ls
+clear
+lah
+cat azahar-portable.sh 
+clear
+lah
+cd ..
+clear
+ls
+lah
+clear
+lah
+clear
+ls
+lah
+clear
+lah
+clear
+lah
+mv .cache ../.cache.bak
+lah
+mv .config ../.config.bak
+clear
+lah
+cd Downloads/
+ls
+cd ..
+claer
+ls
+clear
+ls
+lah
+clear
+lah
+mv ROMs ../ROMs
+cd Saves
+ls
+lah
+fzf
+cd ..
+clear
+lah
+cd .nv
+ls
+cd ..
+clear
+lah
+cd ES-DE
+ls
+lah
+clear
+ls
+lah
+cd ..
+cd ..
+clear
+lah
+clear
+lah
+rm -rf es-de
+clear
+lah
+clear
+clear
+ls
+clear
+lah
+clear
+mv .cache.bak .cache
+mv .config.bak .config
+clear
+lah
+clear
+lah
+clear
+nvim update.sh
+curl https://gitlab.com/es-de/emulationstation-de/-/releases
+clear
+nvim update.sh
+./update.sh 
+pwd
+clear
+nvim update.sh 
+./update.sh 
+clear
+nvim
+./update.sh 
+lah
+clear
+nvim update.sh 
+clear
+lah
+nvim es-de.AppImage 
+fzf
+clear
+alias
+env
+env | fzf
+clear
+exit
+SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+echo $SCRIPT_DIR/
+clear
+exit
+pwd
+z emulators
+pwd
+exit
+echo "\"es-de.AppImage\" not found."
+clear
+exit
+z emulators
+[ -f "./es-de.AppImage" ] || echo "\"es-de.AppImage\" not found" && exit
+z emulators
+ls
+[ -f "./es-de.AppImage" ] && echo "test"
+[ -f "./es-de.AppImage" ] || echo "test"
+clear
+exit
+clear
+exit
+z main
+ls
+lah
+cd .Trash-1000/
+lah
+cd files
+lah
+fzf
+cd ..
+lah
+cd ..
+lah
+clear
+lah
+fzf
+clear
+exit
+z emulators
+ls
+clear
+layh
+clea
+rclear
+clear
+lah
+mkdir .local
+exit
+z emulators
+clear
+lah
+nvim update.sh 
+APP_NAME="es-de.AppImage"
+echo $APP_NAME 
+clear
+exit
+tldr exec
+man exec
+exit
+z emulators
+[ ! -f "$SCRIPT_DIR/$APP_NAME" ] || echo "\"$APP_NAME\" not found" && exit 1
+z emulators
+lah
+[ ! -f "$SCRIPT_DIR/$APP_NAME" ] || echo "\"$APP_NAME\" not found" && exit 1
+clear
+exit
+exit
+clear
+exit
+nvim
+exit
+exit
+z emulators
+ls
+lah
+clear
+nvim update.sh 
+clear
+nvim update.sh 
+lear
+clear
+nvim update.sh 
+nvim launch-es-de.sh 
+tldr 7z
+clear
+exit
+ z down
+ls
+clear
+lah
+cd .resume
+ls
+lah
+cd ..
+clear
+lah
+lah
+fzf
+lah
+clear
+clear
+exit
+z down
+ls
+cd ..
+lah
+7z x retroarch.7z
+clear
+lah
+fzf
+fzf
+7z x RetroArch.7z 
+ls
+cd RetroArch-Linux-x86_64/
+ls
+clear
+lah
+exit
+test="https"+"test"
+echo $test
+test="https"\"test"
+test="https"\"test"
+echo $test
+test="https""something else wiht that"
+echo test
+echo $test
+	api_url="https://gitlab.com/api/v4/projects/es-de%2Femulationstation-de"		"/releases/permalink/latest"
+	api_url="https://gitlab.com/api/v4/projects/es-de%2Femulationstation-de"\		"/releases/permalink/latest"
+clear
+exit
+	api_url="https://gitlab.com/api/v4/projects/es-de%2Femulationstation-de"		"/releases/permalink/latest"
+	echo "Fetching ESDE AppImage: $api_url"
+exit
+api_url="https://gitlab.com/api/v4/projects/es-de%2Femulationstation-de"	"/releases/permalink/latest"                                         
+echo "Fetching ESDE AppImage: $api_url"                                  
+clear
+exit
+download_esde(){ 	local api_url; 	local api_json; 	local download_url;  	api_url="https://gitlab.com/api/v4/projects/es-de%2Femulationstation-de"		"/releases/permalink/latest"; 	echo "Fetching ESDE AppImage: $api_url";  	api_json=$(curl -sfL "$api_url"); 	download_url=$(echo "$api_json" |
+		jq --raw-output \
+		'.assets.links[] | select(.name |
+		endswith("64.AppImage")) | .direct_asset_url' |
+		head -n 1);  	echo "Downloading ESDE AppImage: $download_url"; 	curl -fL "$download_url" 		--output "$SCRIPT_DIR/es-de.AppImage" || 		echo "Failed downloading ESDE AppImage" && exit 1; 	echo "Finished downloading ESDE AppImage: $download_url"; }
+download_esde 
+download_esde(){ 	local api_url; 	local api_json; 	local download_url;  	api_url="https://gitlab.com/api/v4/projects/es-de%2Femulationstation-de"		"/releases/permalink/latest"; 	echo "Fetching ESDE AppImage: $api_url";  	api_json=$(curl -sfL "$api_url"); 	download_url=$(echo "$api_json" |
+		jq --raw-output \
+		'.assets.links[] | select(.name |
+		endswith("64.AppImage")) | .direct_asset_url' |
+		head -n 1);  	echo "Downloading ESDE AppImage: $download_url"; 	curl -fL "$download_url" 		--output "$SCRIPT_DIR/es-de.AppImage" || 		echo "Failed downloading ESDE AppImage" && return 1; 	echo "Finished downloading ESDE AppImage: $download_url"; }
+download_esde 
+exit
+	api_url="https://gitlab.com/api/v4/projects/es-de%2Femulationstation-de/"		"releases/permalink/latest"
+	api_url="https://gitlab.com/api/v4/projects/es-de%2Femulationstation-de/releases/permalink/latest"
+	api_url="https://gitlab.com/api/v4/projects/es-de%2Femulationstation-de/releases/permalink/latest"
+	echo "Fetching ESDE AppImage: $api_url"
+clear
+eix
+z down
+ls
+cd ..
+cd RetroArch-Linux-x86_64/
+basename
+clear
+lah
+basename RetroArch-Linux-x86_64.AppImage
+basename RetroArch-Linux-x86_64.AppImage | xsel --cliboard
+basename RetroArch-Linux-x86_64.AppImage | xsel --clipboard
+clear
+cd ..
+	cp "RetroArch-Linux-x86_64/RetroArch-Linux-x86_64.AppImage" ..
+cp 	cp RetroArch-Linux-x86_64/RetroArch-Linux-x86_64.AppImage ..
+	cp RetroArch-Linux-x86_64/RetroArch-Linux-x86_64.AppImage ..
+clear
+man 7z
+tdlr 7z 
+tldr z
+tldr 7z
+clear
+7z x RetroArch.7z -o retroarch
+7z x RetroArch.7z -o=retroarch
+cd retroarch
+clear
+lah
+clear
+7z x RetroArch.7z -o=retroarch
+clear
+lah
+cd retroarch
+clear
+ls
+cd ..
+fzf
+cd ..
+cd retroarch
+clear
+ls
+cleare
+xit
+exit
+	mv RetroArch-Linux-x86_64/RetroArch-Linux-x86_64.AppImage ..
+clear
+exit
+cd RetroArch-Linux-x86_64/
+ls
+cd ..
+clear
+	mv RetroArch-Linux-x86_64/RetroArch-Linux-x86_64.AppImage .
+ls
+clear
+exit
+z emulators
+clear
+./update.sh 
+ls
+cd ..
+ls
+fzf
+clear
+ls
+cd emulators
+ls
+rm -rf retroarch.7z 
+./update
+./update.sh 
+ls
+clear
+exit
+	mv "$SCRIPT_DIR/RetroArch-Linux-x86_64/RetroArch-Linux-x86_64.AppImage"		"$SCRIPT_DIR/retroarch.AppImage"
+clear
+lah
+7z x RetroArch.7z 
+	mv "$SCRIPT_DIR/RetroArch-Linux-x86_64/RetroArch-Linux-x86_64.AppImage"		"$SCRIPT_DIR/retroarch.AppImage"
+	mv "RetroArch-Linux-x86_64/RetroArch-Linux-x86_64.AppImage"		"$SCRIPT_DIR/retroarch.AppImage"
+clear
+exit
+pkill cs2
+steam
+clearexit
+EDEN_URL=$(curl -sfL "https://git.eden-emu.dev/api/v1/repos/eden-emu/eden/releases?limit=5&token=" \
+            | grep -oP '"browser_download_url":\s*"\K[^"]*' \
+            | grep -iP "amd64.*\.AppImage$|x86_64.*\.AppImage$" \
+            | grep -iv "arm\|zsync\|deb\|room" \
+            | head -1) || true
+echo $EDEN_URL 
+EDEN_URL=$(curl -sfL "https://git.eden-emu.dev/api/v1/repos/eden-emu/eden/releases?limit=5&token="
+EDEN_URL=$(curl -sfL "https://git.eden-emu.dev/api/v1/repos/eden-emu/eden/releases?limit=5&token="
+clear
+exit
+clear
+https://git.eden-emu.dev/eden-emu/eden/releases
+curl -sfL https://git.eden-emu.dev/eden-emu/eden/releases
+clear
+exit
+curl -sfL "https://git.eden-emu.dev/api/v1/repos/eden-emu/eden/releases?limit=5&token="
+api_json=curl -sfL "https://git.eden-emu.dev/api/v1/repos/eden-emu/eden/releases?limit=5&token="
+clear
+exit
+sudo pacman -S shellharden
+clear
+exit
+sudo pacman -Rcns shellharden 
+sudo pacman -S rustup
+exit
+z emu
+./update.sh 
+ls
+clear
+lah
+clear
+lah
+clear
+nvim launch-retroarch.sh
+cp launch-es-de.sh launch-retroarch.sh
+nvim launch-retroarch.sh 
+z emulators
+ls
+nvim update
+nvim update.sh
+clear
+clear
+rustup default cargo
+rustup default stable
+	local api_url api_json download_url
+	api_url="https://git.eden-emu.dev/api/v1/repos/eden-emu/eden/releases?limit=5&token="
+	echo "Fetching eden.AppImage: $api_url"
+	api_json=$(curl -sfL "$api_url")
+api_json
+echo $api_json | jq '.[] | keys'
+echo $api_json | jq '.[]' | bat
+echo $api_json | jq '.assets' | bat
+echo $api_json | jq '.assets[]' | bat
+echo $api_json | jq '[].asset' | bat
+echo $api_json | jq '.[].assets' | bat
+echo $api_json | jq '.[].assets | .select(.name | endswith(".AppImage"))' | bat
+echo $api_json | jq '.[].assets | .select(.name | endswith(\".AppImage\"))' | bat
+echo $api_json | jq '.[].assets | .select(.name | endswith(".AppImage"))' | bat
+echo $api_json | jq '.[].assets | .select(.name | endswith(".AppImage"))'
+echo $api_json | jq '.[].assets | .select(.name)'
+echo $api_json | jq '.[].assets | .select(.name | .endswith(".AppImage"))' | bat
+tldr jwq
+tldr jq
+man jq
+echo $api_json | jq '.[].assets | .select(.name | .endswith(".AppImage")) | .direct_asset_url' | bat
+clear
+clear
+echo $api_json | jq '.[].assets | .select(.name)' | bat
+echo $api_json | jq '.[].assets' | bat
+clear
+man jq
+echo $api_json | jq '.[].assets | .endswith(".AppImage")' | bat
+echo $api_json | jq '.[].assets | .endswith=".AppImage"' | bat
+echo $api_json | jq '.[].assets | .endswith(".AppImage")' | bat
+echo $api_json | jq '.[].assets | .endswith".AppImage"' | bat
+echo $api_json | jq '.[].assets | .endswith(".AppImage"' | bat
+echo $api_json | jq '.[].assets | .endswith(".AppImage")' | bat
+man jq
+echo $api_json | jq '.[].assets | endswith(".AppImage")' | bat
+echo $api_json | jq '.[] | endswith(".AppImage")' | bat
+echo $api_json | jq '.[].assets | select(endswith(".AppImage"))' | bat
+echo $api_json | jq '.[].assets | select(.name | endswith(".AppImage"))' | bat
+echo $api_json | jq '.[].assets' | bat
+echo $api_json | jq '.[].assets | select(.name | endswith(".AppImage"))' | bat
+echo $api_json | jq '.[].assets | select(.name | endswith("Image"))' | bat
+echo $api_json | jq --raw-output '.[].assets | select(.name | endswith("Image"))' | bat
+echo $api_json | jq --raw-output 		'.assets.links[] | select(.name |
+		endswith("64.AppImage"))
+
+q
+echo $api_json | jq --raw-output 		'.assets.links[] | select(.name |
+		endswith("64.AppImage"))'
+echo $api_json | jq --raw-output '.[].assets | select(.name |
+		endswith("64.AppImage"))'
+clear
+echo $api_json | jq '.assets'
+echo $api_json | jq '.[].assets'
+echo $api_json | jq '.[].assets | select(.name | endswith(".AppImage"))'
+echo $api_json | jq '.[].assets | select(.[].name | endswith(".AppImage"))'
+clear
+echo $api_json | jq '.assets'
+echo $api_json | jq '.assets.[]'
+echo $api_json | jq '.assets.links[]'
+echo $api_json | jq '.'
+echo $api_json | jq '.' | grep assets
+echo $api_json | jq '.assets.assets[]'
+echo $api_json | jq '.[].assets'
+echo $api_json | jq '.[].assets | .name | endswith(".AppImage")'
+echo $api_json | jq '.[].assets | .name | select(.name == "eden-room-x86_64-linux-musl")'
+echo $api_json | jq '.[].assets | .name | select(.[].name)'
+echo $api_json | jq '.[].assets | .name | select(.[])'
+echo $api_json | jq '.[].assets | .name | select()'
+echo $api_json | jq '.[].assets | .name'
+echo $api_json | jq '.[].assets'
+echo $api_json | jq '.[].assets | select(.name)'
+echo $api_json | jq '.[].assets | select(.name | endswith(.AppImage))'
+echo $api_json | jq '.[] | select(.name | endswith(.AppImage))'
+echo $api_json | jq '.[] | select(.name == ")'
+echo $api_json | jq '.[] | select(.name == "eden-room-x86_64-unknown-linux-musl")'
+echo $api_json | jq '.[] | select(.name == "eden-room-x86_64-unknown-linux-musl")'
+clear
+echo $api_json | jq 'key'
+echo $api_json | jq 'keys'
+echo $api_json | jq '0'
+echo $api_json | jq '.key'
+echo $api_json | jq '.keys'
+clear
+echo $api_json | jq '. | keys'
+echo $api_json | jq '0.[]'
+clear
+echo $api_json | jq '.[] | keys'
+echo $api_json | jq '.[] .assets'
+echo $api_json | jq '.[] .assets | name'
+echo $api_json | jq '.[] .assets | .name'
+echo $api_json | jq '.[] .assets | .keys'
+echo $api_json | jq '.[] .assets | keys'
+clear
+echo $api_json | jq '.[] .assets'
+echo $api_json | jq '.[] .assets | select(.name | endswith(".AppImage"))'
+clear
+echo $api_json | jq '.[] .assets[] | select(.name | endswith(".AppImage"))'
+echo $api_json | jq '.[] .assets[] | select(.name | endswith(".AppImage"))' | bat
+echo $api_json | jq '.[] .assets[] | select(.name | endswith("-clang-pgo.AppImage"))' | bat
+echo $api_json | jq '.[] .assets[] | select(.name | endswith("amd64-clang-pgo.AppImage"))' | bat
+echo $api_json | jq '.[] .assets[] | select(.name | endswith("amd64-clang-pgo.AppImage"))' | head -n 1
+echo $api_json | jq '.[] .assets[] | select(.name | endswith("amd64-clang-pgo.AppImage")) | .browser_download_url' | head -n 1
+curl -fL -o eden.AppImage   "https://stable.eden-emu.dev/v0.2.1/Eden-Linux-v0.2.1-amd64-clang-pgo.AppImage"
+clear
+exit
+./update.sh 
+clear
+exit
+clear
+exit
+sudo swapon /dev/linux/swap
+pkill steam
+exit
+lsblk
+cd /run
+cd media/tuxy
+ls
+lah
+clear
+ls
+sudo ntfsfix -d /dev/sdb1
+exit
+./update.sh
+z emu
+./update.sh 
+clear
+ls
+clear
+lah
+chmod +x launch.sh 
+./launch.sh eden
+clear
+lah
+lah
+clear
+exit
+nvim
+clear
+nvim update.sh 
+clear
+nvim update.sh 
+exit
+exit
+rustup default stable
+clear
+exit
+ls
+clear
+z main
+ls
+clear
+cd emulators
+ls
+clear
+lah
+trash --help
+trash files
+trash-list
+trash-list | fzf
+paru -S extundelete
+sudo umount /run/media/tuxy/main 
+nvim
+exit
+exit
+sudo extundelete /dev/sdb1 --restore-all
+sudo ntfsfix -d /dev/sdb1
+sudo extundelete /dev/sdb1 --restore-all
+sudo extundelete /dev/sdb --restore-all
+sudo pacman -S testdisk
+sudo testdisk
+qqclear
+clear
+sudo pacman -S photorec
+sudo pacman -S photorea2c
+sudo pacman -S photoreac2
+sudo pacman -S photorec
+sudo pacman -S photorec2
+sudo pacman -Ss photorec2
+sudo pacman -Ss photorec
+sudo photorec
+cd Downloads/recup_dir.
+ls
+cd Downloads/
+ls
+clear
+ls
+cd recup_dir.1
+ls
+clear
+lah
+cat f9912872.txt 
+clear
+lah
+cd ..
+lah
+clear
+ls
+rm -rf recup_dir.*
+clear
+sudo rm -rf recup_dir.*
+clear
+lah
+clear
+exit
+sudo pacman -S ext4magic
+sudo pacman -Ss ext4magic
+paru -Ss ext4magic
+paru -S ext4magic-patch-extent-free
+clear
+sudo pacman -S ddrescue
+clear
+sudo ddrescue
+tldr ddrescue 
+clear
+sudo ddrescue /dev/sdb1 test.iso
+ssh homelab
+ssh homelab
+ssh homelab
+ssh homelab
+cd Downlaods
+ls
+clear
+ls
+cd Downloads
+ls
+cd ..
+clear
+ls
+fzf
+sudo dd status=progress if=test.iso of=/dev/test
+clear
+exit
+lsblk
+clear
+exi
+rm -rf test.iso 
+clear
+lah
+clear
+exit
+lsblk
+pkill steam
+steam
+steam
+pkill steam
+clear
+lsblk
+sudo ntfsfix -d /dev/sdb1
+ear
+sudo rm -rf /run/media/tuxy/main
+cd .config
+clear
+lah
+clear
+lah
+nvim launch.sh 
+rustup default stable
+tldr rustup
+rustup run toolchain clippy
+rust run toolchain
+rustup run toolchain
+clear
+rust run toolchain clippy
+clear
+rustup run toolchain clippy
+clear
+lah
+clear
+rustup --help
+clear
+rustup update
+rustup component add clippy
+clear
+clippy-driver --help
+clear
+exit
+z emulators
+./launch.sh retroarch
+./retroarch.AppImage 
+./launch.sh retroarch
+clear
+./launch.sh retroarch
+clear
+lah
+./launch.sh 
+clear
+./launch.sh retroarch
+clear
+nvidia-smi
+clear
+clear
+sudo nvidia-smi | xsel --clipboard
+sudo nvidia-smi | xsel --clipboard
+tuxy/main/emulators > ./launch.sh retroarch
+Running retroarch.AppImage
+pci id for fd 17: 10de:25a2, driver (null)
+pci id for fd 18: 10de:25a2, driver (null)
+pci id for fd 17: 10de:25a2, driver (null)
+pci id for fd 18: 10de:25a2, driver (null)
+pci id for fd 17: 10de:25a2, driver (null)
+pci id for fd 18: 10de:25a2, driver (null)
+pci id for fd 17: 10de:25a2, driver (null)
+pci id for fd 18: 10de:25a2, driver (null)
+tuxy/main/emulators > clear
+nvidia-smi | xsel --clipboard
+tuxy/main/emulators > ./launch.sh retroarch
+Running retroarch.AppImage
+pci id for fd 17: 10de:25a2, driver (null)
+pci id for fd 18: 10de:25a2, driver (null)
+pci id for fd 17: 10de:25a2, driver (null)
+pci id for fd 18: 10de:25a2, driver (null)
+pci id for fd 17: 10de:25a2, driver (null)
+pci id for fd 18: 10de:25a2, driver (null)
+pci id for fd 17: 10de:25a2, driver (null)
+pci id for fd 18: 10de:25a2, driver (null)
+tuxy/main/emulators > 
+tuxy/main/emulators > ./launch.sh retroarch
+Running retroarch.AppImage
+pci id for fd 17: 10de:25a2, driver (null)
+pci id for fd 18: 10de:25a2, driver (null)
+pci id for fd 17: 10de:25a2, driver (null)
+pci id for fd 18: 10de:25a2, driver (null)
+pci id for fd 17: 10de:25a2, driver (null)
+pci id for fd 18: 10de:25a2, driver (null)
+pci id for fd 17: 10de:25a2, driver (null)
+pci id for fd 18: 10de:25a2, driver (null)
+tuxy/main/emulators >ear
+clear
+./retroarch.AppImage --appimage-extract-and-run --verbose 2>&1 | tee retroarch.logcclear
+clear
+nvim launch.sh 
+lah
+nvim launch.sh 
+clear
+lah
+lah
+cat launch.sh 
+nvim retroarch.logcclear 
+rm -rf retroarch.logcclear 
+clear
+lah
+exit
+exec /run/media/tuxy/main/emulators/update.sh
+SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+clear
+exec /run/media/tuxy/main/emulators/update.sh
+exec /run/media/tuxy/main/emulators/launch.sh 
+clear
+exit
+z emulators
+ls
+./launch.sh retroarch
+./launch.sh retroarch
+./launch.sh retroarch
+clear
+exit
+cd .cofnig
+ls
+cd .config
+ls
+rm -rf retroarch 
+clear
+exit
+exec /run/media/tuxy/main/emulators/launch.sh retroarch
+paru -Rcns wpa_supplicant 
+sudo systemctl stop wpa_supplicant.service 
+sudo pacman -S iwctl
+sudo pacman -S iwd
+sudo systemctl enable iwd
+sudo systemctl enable --now iwd
+sudo systemctl start iwd
+clear
+sudo nvim /etc/NetworkManager/conf.d/iwd.conf
+sudo systemctl restart NetworkManager
+clear
+sudo systemctl disable --now wpa_supplicant
+clear
+xclear
+clear
+xit
+exit
+adb devices
+clear
+adb devices
+clear
+fastboot devices
+clear
+lah
+clear
+ls
+clear
+lah
+cd Android
+clear
+lah
+fzf
+z main
+ls
+clear
+exit
+fzf
+curl -fL https://github.com/Droid-ify/client/releases/download/v0.7.8/app-release.apk
+curl -fL https://github.com/Droid-ify/client/releases/download/v0.7.8/app-release.apk -o droidify.apk
+adb devices
+adb sideload NikGapps-core-arm64-14-20260204-signed.zip 
+rsync tuxy@homelab:/home/tuxy/Android/moto-g71/magisk.zip
+ls
+rsync tuxy@homelab:/home/tuxy/Android/moto-g71/magisk.zip
+rsync tuxy@homelab:/home/tuxy/Android/moto-g71/magisk.zip .
+ls
+fzf
+clear
+adb sideload magisk.zip
+ls
+unzip Tiny-Fastboot-Script_v1.10.6_en-US_by_AlphaEva.zip 
+lah
+clear
+ls
+mkdir test
+mv Tiny-Fastboot-Script_v1.10.6_en-US_by_AlphaEva.zip test
+cd test
+ls
+clear
+unzip Tiny-Fastboot-Script_v1.10.6_en-US_by_AlphaEva.zip 
+ls
+clear
+ls
+cd tools
+ls
+cd ..
+clear
+ls
+rsync flash.bat tuxy@homelab
+rsync flash.bat tuxy@homelab:/home/tuxy/Android/moto-g71
+fzf
+flash.ba5t
+clear
+exit
+rsync tuxy@homelab:/home/tuxy/Android/moto-g71/servicefile.xml
+rsync tuxy@homelab:/home/tuxy/Android/moto-g71/servicefile.xml .
+ls
+nvim servicefile.xml 
+rsync tuxy@homelab:/home/tuxy/Android/moto-g71/flashfile.xml .
+nvim flashfile.xml 
+nvim flash.sh
+rsync flash.sh tuxy@homelab:/home/tuxy/Android/moto-g71
+exit
+ssh homelab
+clear
+ssh homelab
+ssh homelab
+pkill steam
+clear
+steam
+steam
+steam
+clear
+exit
+ssh homelab
+ssh homelab
+clear
+ssh homelab
+nvim
+ssh homelab
+ssh homelab
+clear
+ssh tuxy@100.123.164.83 
+clear
+ssh tuxy@100.123.164.83 
+z main
+ls
+clear
+cd /run/media/tuxy
+ls
+steam
+steam
+pkill steam
+steam
+steam
+iwd
+iwctl
+clear
+nmtui
+sudo reboot now
+dat
+date
+sudo pacman -Ss zathura
+clear
+tldr zathura
+clear
+zathura
+clear
+cd Downloas
+cd Downloads/
+ls
+zathura Forta\ Ben\ -\ Sams\ Teach\ Yourself\ SQL\ in\ 10\ Minutes\ -\ 2013.epub 
+paru -Ss zathura | grep epub
+paru -S zathura-epub-mupdf
+clear
+exit
+z down
+ls
+cd Forta\ B.\ SQL\ in\ 10\ Minutes\ a\ Day.\ Sams\ Teach\ Yourself\ 5ed\ 2020/
+ls
+clear
+lah
+cd ..
+ls
+clear
+rm -rf Forta\ B.\ SQL\ in\ 10\ Minutes\ a\ Day.\ Sams\ Teach\ Yourself\ 5ed\ 2020/
+clear
+exit
+cd Downloads
+ls
+clear
+ls
+zathura Forta\ Ben\ -\ Sams\ Teach\ Yourself\ SQL\ in\ 10\ Minutes\ -\ 2013.epub 
+cd ..
+clear
+lah
+fzf
+ls | grep ".epub"
+mv *.epub Downloads
+ls
+clear
+cd Downloads
+ls
+clear
+clear
+lah
+zathura Forta\,\ Ben\ -\ Sams\ Teach\ Yourself\ SQL\ in\ 10\ Minutes\ a\ Day\,\ 5th\ Edition\ \(2020\,\ Sams\)\ -\ libgen.li.epub 
+clear
+lah
+rm -rf *2020*
+lah
+zathura \[Sams\ Teach\ Yourself\]\ Ryan\ Stephens\ -\ SQL\ in\ 24\ Hours\,\ Sams\ Teach\ Yourself\,\ 7th\ Edition\ \(2021\,\ Sams\)\ -\ libgen.li.epub 
+clear
+lah
+mkdir sams
+mv Forta\ Ben\ -\ Sams\ Teach\ Yourself\ SQL\ in\ 10\ Minutes\ -\ 2013.epub sams/teach-yourself-sql-in-10-min.epub
+clear
+lah
+cd sams
+ls
+cd ..
+clear
+ls
+mv \[Sams\ Teach\ Yourself\]\ Ryan\ Stephens\ -\ SQL\ in\ 24\ Hours\,\ Sams\ Teach\ Yourself\,\ 7th\ Edition\ \(2021\,\ Sams\)\ -\ libgen.li.epub sams/teach-yourself-sql-in-1-day.epub
+cd sams
+ls
+cd ..
+clear
+ls
+rsync sams tuxy@homelab:/home/tuxy/Books/
+rsync -r sams tuxy@homelab:/home/tuxy/Books/
+clear
+dua
+rm -rf sams
+fzf
+rm -rf tuxy@homelab 
+exit
+ssh homelab
+rsync abyss-setup-v1.2.3.sh tuxy@homelab
+rsync abyss-setup-v1.2.3.sh tuxy@homelab:/home/tuxy/Downloads/
+clear
+paru -Ss helium
+paru -Ss helium-browser | grep bin
+paru -S helium-browser-bin
+paru -S helium-browser-bin
+paru -Sy helium-browser-bin
+clear
+cat /etc/resolv.conf 
+clear
+exit
+lscpu | grep -i '^Flags'
+grep -m1 -o 'avx2\|avx512f\|sse4_2\|avx' /proc/cpuinfo
+paru -Ss throium
+paru -Ss thorium
+paru -Ss thorium | grep bin
+paru -S paru -S thorium-browser-beta-avx2-bin
+paru -S thorium-browser-beta-avx2-bin
+clea
+cat ..ssh/conf
+cat ..ssh/config
+cat .ssh/config
+sudo systemclt start docker
+sudo systemctl start docker
+clear
+sudo docker compose -f pihole_docker.yml up
+sudo docker compose -f pihole_docker.yml up
+exit
+sudo swapon /dev/linux/swap
+steam
+ssh homelab
+clear
+ssh homelab
+sudo systemctl status syncthing
+sudo systemctl status syncthing@tuxy.service 
+clear
+sudo systemctl status syncthing@tuxy.service 
+sudo systemctl reload syncthing@tuxy.service 
+sudo systemctl restart syncthing@tuxy.service 
+sudo systemctl status syncthing@tuxy.service 
+foot --server &
+pkill overwatch
+htop
+clea
+free -h
+pkill steam
+steam
+clear
+steam
+clear
+pkill steam
+steam
+clear
+steam
+steam
+clear
+exit
+pkill steam
+clear
+exit
+sudo docker network connect tuxy_default pihole
+lah
+clear
+dig @127.0.0.1 google.com
+clear
+exit
+cd Downloads
+ls
+lah
+clear
+ls
+cd Jumanji.1995.REMASTERED.1080p.BluRay.x265-RARBG/
+ls
+mv Jumanji.1995.REMASTERED.1080p.BluRay.x265-RARBG.mp4 jumanji(1995).mp4
+mv Jumanji.1995.REMASTERED.1080p.BluRay.x265-RARBG.mp4 jumanji\(1995\).mp4
+ls
+mv jumanji\(1995\).mp4 tuxy@homelab:/home/tuxy/Movies/jumanji
+mv jumanji\(1995\).mp4 tuxy@homelab:/home/tuxy/Movies/jumanji/
+mv jumanji\(1995\).mp4 tuxy@homelab:/home/tuxy/Movies
+ls
+rsync -r jumanji\(1995\).mp4 tuxy@homelab:/home/tuxy/Movies/jumanji/
+clear
+exit
+ls
+rm -rf Sent
+ssh tuxy@homelab
+ls
+cd Send
+ls
+rm -rf jumanji\(1995\).mp4 
+exit
+pkill steam
+cd Downloads
+ls
+cd www.UIndex.org\ \ \ \ -\ \ \ \ Obsession\ 2025\ 1080p\ BluRayRip\ Opus\ 7\ 1\ x265-Lootera/
+ls
+clear
+ls
+mv Obsession\ 2025\ 1080p\ BluRayRip\ Opus\ 7\ 1\ x265-Lootera.mkv obsession.mkv
+clear
+ls
+mv obsession.mkv ../../Send/
+exit
+cd .local/share
+cd applications
+ls
+clear
+fzf
+clear
+exit
+lsblk
+clear
+lah
+clear
+lah
+clear
+lah
+nvim
+exit
+exit
+lsbkol
+lsblk
+clear
+sudo ntfsfix -d /dev/sdb1
+clear
+exit
+lsblk
+pkill steam
+clear
+sudo ntfsfix -d /dev/sdb1
+lsblk
+lsblk
+clear
+exit
+pkill steam
+clear
+steam
+clear
+pkill steam
+clear
+steam
+clear
+steam
+clear
+pkill steam
+clear
+steam
+clear
+steam
+clear
+pkill steam
+lsblk
+clear
+lsblk
+sudo ntfsfix -d /dev/sdc1
+clear
+steam
+lsblk
+clear
+exit
+lvs
+clear
+sduo lsv
+sudo lvs
+tldr lvresize
+sudo lvresize --size 200G /dev/linux/backup
+sudo lvresize -r --size 200G /dev/linux/backup
+lsblk
+sudo lvresize -r --size 100G /dev/linux/home
+clear
+clear
+exit
+lsc
+clear
+exit
+sudo gnome-disks
+sudo gnome-disks
+sudo gnome-disks
+echo $DISPLAY
+echo $XAUTHORITY
+echo $WAYLAND_DISPLAY
+echo $XDG_SESSION_TYPE
+sudo pacman -S polkit
+clear
+systemctl status polkit
+clear
+systemctl status polkit
+gnome-disks
+clear
+exit
+ssh homelab
+clear
+ssh homelab
+ssh homelab
+clear
+ssh homelab
+lsblk
+timeshift-gtk
+sudo timeshift-gtk
+sudo timeshift-gtk
+clear
+clear
+lsblk
+sudo systemctl enable docker
+sudo systemctl start docker
+nvim .config/autostart.sh 
+clear
+sudo systemctl start docker
+clear
+sudo docker compose -f pihole_docker.yml up
+sudo docker compose -f pihole_docker.yml up
+exit
+lsblk
+clear
+sudo ntfsfix -d /dev/sda1
+btop
+cd /boot
+dua
+sudo pacman -Syu
+paru -Sy cachyos
+paru -Ss cachyos
+pacman -Ss cachy
+sudo pacman -S linux-cachyos linux-cachyos-headers
+clear
+clear
+sudo pacman -Syu
+paru -Rcns brave-bin
+paru -Rcns librewolf-hellfire-bin 
+sudo pacman -Syu
+sudo timeshift-gtk\
+sudo timeshift-gtk
+sudo reboot now
+clear
+exit
+pkill steam
+clear
+exit
+ls
+fzf
+clear
+exit
+nvim test.sh
+chmod +x test.sh
+./test.sh
+./test.sh
+z down
+ls
+exit
+lsblk
+clear
+lsblk
+clear
+lsblk
+lsblk
+lsblk
+clear
+lsblk
+clear
+lsblk
+clear
+clear
+lsblk
+clear
+clear
+lah
+clear
+./test.sh
+clear
+clear
+lsblk
+clear
+exit
+ls
+clear
+lsblk -f
+lsblk
+clear
+exit
+lsblk
+clear
+exit
+ls
+clear
+lah
+clear
+lah
+clear
+sudo cfdisk /dev/sdb
+clear
+lsblk
+clear
+paru -S woeusb-ng wimlib
+clear
+woeusb
+clear
+sudo woeusbgui 
+clear
+lsblk
+clear
+lsblk
+clear
+exit
+pkill steam
+paru -S virtmanager
+paru -S virt-manager
+sudo systemctl stop docker
+clear
+clear
+sudo pacman -S dnsmasq
+sudo systemctl enable --now dnsmasq
+clear
+systemctl status dnsmasq
+clear
+exit
+tldr virshw
+sudo virsh net-list
+sudo virsh net-start
+sudo virsh net-start default
+sudo sysetmctl stop dnsmasq
+sudo systemctl stop dnsmasq
+sudo virsh net-start default
+clear
+exit
+lsusb
+lsblk
+sudo systemctl start dnsmasq
+sudo virsh net-list
+sudo virsh net-start default
+sudo systemctl stop dnsmasq
+sudo virsh net-start default
+sudo systemctl enable --now virtd
+sudo systemctl enable --now libvirtd
+clear
+exit
+sudo pacman -S --needed   wimlib ntfs-3g dosfstools   gptfdisk parted util-linux   curl
+clear
+exit
+lsblk
+exit
+clear
+sudo sh win.sh Downloads/atomic-11-2.1.iso /dev/sda
+clear
+lah
+clear
+ls
+fzf
+clear
+ls
+cat win.sh | wl-copy
+cat win.sh | xsel --clipboard
+clear
+nvim winin.sh
+chmod +x winin.sh 
+sudo sh winin.sh Downloads/atomic-11-2.1.iso /dev/sda 1
+clear
+sudo sh winin.sh Downloads/atomic-11-2.1.iso /dev/sda
+pkill tmux
+clea
+rexit
+exit
+nvim win.sh
+chmod +x win.sh 
+./win.sh 
+clear
+sudo win.sh
+sudo ./win.sh
+sudo ./win.sh Downloads/atomic-11-2.1.iso /dev/sda
+clear
+sudo sh win.sh Downloads/atomic-11-2.1.iso /dev/sda
+clear
+clear
+sudo cfdisk
+clear
+tmux
+exit
+lsblk
+clear
+exit
+lsblk
+sudo cfdisk
+sgdisk --zap-all /dev/sda
+sudo sgdisk --zap-all /dev/sda
+clear
+exit
+exit
+./winin.sh Downloads/atomic-11-2.1.iso /dev/sda
+sudo ./winin.sh Downloads/atomic-11-2.1.iso /dev/sda
+clear
+lsblk
+clear
+exit
+df -h
+clear
+exit
+sudo ./winin.sh Downloads/atomic-11-2.1.iso /dev/sda
+sudo ./winin.sh Downloads/atomic-11-2.1.iso /dev/sda
+sudo virsh net-start default
+sudo systemctl stop dnsmasq
+sudo systemctl disable dnsmasq
+exit
+sudo virsh net-start default
+exit
+paru -S os-prober
+clear
+tldr os-prober
+sudo pacman -S efibootmgr
+clear
+exit
+sudo os-prober
+sudo grub-mkconfig -o /boot/grub/grub.cfg
+sudo update-grub
+clear
+sudo nvim /etc/default/grub 
+sudo grub-mkconfig -o /boot/grub/grub.cfg
+sudo reboot now
+lsblk
+exit
+lsusb -t
+lsusb -t | xsel --clipboard
+lsusb
+lsusb | xsel --clipboard
+lsblk -o NAME,PATH,SIZE,MODEL,VENDOR,TRAN | xsel --clipboard
+sudo lsusb -v -d 0bc2:5030 | head -40
+sudo lsusb -v -d 0bc2:5030 | head -40 | xsel --clipboard
+sudo smartctl -d sat -a /dev/sda
+sudo pacman -S smartmontools sg3_utils usbutils
+clear
+sudo sg_scan -i
+lsblk -o NAME,SIZE,MODEL,VENDOR,TRAN
+sudo smartctl --scan-open
+sudo smartctl -x -d sat /dev/sda
+clear
+sudo modprobe uas
+sudo modprobe usb_storage
+sudo dmesg | tail -60
+lsblk
+clear
+exit
+lsblk
+clea
+sudo fdisk -l
+sudo dmesg | grep -iE 'ata|sata|scsi|error|failed|firmware'
+sudo dmesg | grep -iE 'ata|sata|scsi|error|failed|firmware'
+sudo dmesg | grep -iE 'ata|sata|scsi|error|failed|firmware' | xsel --clipboard
+lsblk
+cd .config
+ls
+clear
+	setxkbmap -option caps:escape &
+2004
+git clone https://github.com/your-org/hypr-migrate.git
+cd hypr-migrate
+git clone https://github.com/your-org/hypr-migrate
+clear
+https://github.com/loeclos/hypr-migrate
+clear
+git clone https://github.com/loeclos/hypr-migrate
+cd hypr-migrate/
+lah
+./hypr-migrate.py
+python hypr_migrate.py ~/.config/hypr/hyprland.conf
+clear
+ls
+python hypr_migrate.py ~/.config/hypr/hyprland.conf --out ~/.config/hypr/hyprland.lua
+python hypr_migrate.py ~/.config/hypr/hyprland.conf --out ~/.config/hypr/hyprland.lua --verbose
+clear
+ls
+ls .config
+clear
+cd .config/hypr
+ls
+ls
+clear
+ls
+cat hyprlang.lua
+clear
+nvim hyprland.
+clea
+rls
+clear
+ls
+lsblk
+lsblk
+lsblk
+cd hypr-migrate/
+python hypr_migrate.py ~/.config/hypr/hyprland.conf --out ~/.config/hypr/hyprland.lua --verbose
+.cache/tealdeer/tldr-pages/pages.en/linux/ntfsfix.md 2004
+sudo ntfsfix -d /dev/sda1
+lsblk
+lsbkl
+lsblk
+lsblk
+clear
+lsbk
+lsblk
+lsub
+lsusb
+lsblk
+lsblk
+clear
+lsbkl
+clear
+lsblk
+lsbkl
+clear
+lsblk
+clear
+lsblk -f
+lsblk -f
+lsblk -f
+sudo gnome-disks
+sudo gnome-disks
+lsblk
+clear
+lsblk
+sudo gnome-disks
+cd .config/hypr
+ls
+clear
+ls
+nvim hyprland.lua 
+clear
+ls
+nvim hyprland.conf
+clear
+lah
+nvim hyprland.lua 
+clear
+exit
+clear
+lsblk
+pkill stea
+pkill steam
+clea
+sudo swapon /dev/linux/swap
+pkill easyeffects
+clear
+exit
+cd .config
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+sudo pacman -S wlroots
+sudo pacman -Ss wlroots
+whoami
+clear
+clear
+exit
+st
+exit
+	setxkbmap -option caps:escape &
+clear
+exit
+EXITexit
+cd .config
+ls
+cdqtile
+cd qtile
+ls
+clear
+nvim config.py
+qtile
+clear
+clear
+qtile --help
+qtile check
+ear
+clear
+qtile check
+sudo pacman -S mypy
+qtile check
+qtile check
+ear
+exit
+ls
+clear
+ls
+lsblk
+clear
+cd .cofnig
+ls
+clear
+cd .config
+ls
+cd qtile
+clear
+ls
+nvim config.py
+clear
+sudo pacman -Syu
+ls
+clea
+rls
+clear
+clear
+clear
+lah
+clear
+ls
+cd .cofnig
+clear
+ls
+cd .config
+clear
+ls
+easyeffects 
+easyeefects
+easyeffects 
+paru -S betterbird
+clear
+exi
+exit
+sudo timeshift-gtk
+clear
+exit
+paru -S betterbird
+paru -Syu
+paru -Syu
+clear
+clear
+lah
+clear
+lah
+rm -rf *.sh
+rm -rf yt*
+clear
+ls
+rm -rf Pow*
+clear
+ls
+rm -rf Micro*
+clear
+lah
+rm -rf *cmd*
+clear
+ls
+clear
+ls
+clear
+ls
+trash-list
+clear
+tldr trash
+trash-empty
+clear
+dua
+cd .local
+dua
+cd share
+dua
+clear
+ls
+rm -rf bottles
+sudo flatpak remove bottles
+sudo flatpak search bottles
+sudo flatpak uninstall bottles
+sudo flatpak uninstall Bottles
+sudo flatpak uninstall com.usebottles.bottles
+tldr flatpak
+sudo flatpak remove com.usebottles.bottles
+clear
+sudo flatpak list
+clear
+z appliations
+ls
+cd .config
+ls
+cd applications/
+ls
+rm -rf Office*
+clear
+clear
+exit
+clear
+ls
+clear
+ls
+clear
+clear
+ai --help
+ai status
+clear
+clear
+ai status
+ai
+ai update
+ai list
+ai update Obsidian
+ai update Rnote
+ai update --help
+clear
+ls
+cd Applications
+clear
+lah
+clear
+ls
+lah
+cat Rnote-0.14.2-2-anylinux-x86_64.AppImage.zsync 
+clear
+lah
+clear
+exit
+ls
+clear
+lah
+rm -rf .waterfox
+clear
+lah
+rm -rf .mozilla
+clear
+ls
+cd .cnfig
+clear
+exit
+paru -S pipewire
+easyeffects 
+pulseaudio
+pipewire
+nvim
+xprop | fzf
+clear
+xprop
+clear
+exit
+clear
+exit
+pkill steam
+cd .config
+ls
+cd qtile
+nvim config.py
+clear
+exit
+sudo pacman -Ss jetbrains
+sudo pacman -S ttf-jetbrains-mono-nerd
+pkill steam
+clear
+sudo pacman -Ss nerd | grep icon
+sudo pacman -Ss nerd | grep symbol
+sudo pacman -S 
+clear
+sudo pacman -Ss nerd | grep symbol
+sudo pacman -S ttf-nerd-fonts-symbols ttf-nerd-fonts-symbols-common ttf-nerd-fonts-mono
+clear
+sudo pacman -S ttf-nerd-fonts-symbols ttf-nerd-fonts-symbols-common ttf-nerd-fonts-symbols-mono
+clear
+exit
+steam
+pkill steam
+clear
+clear
+paru -S htop
+sudo pacman -S strace
+clear
+htop
+clear
+exit
+clear
+exit
+paru -Ss btop++
+clear
+sudo pacman -Ss btop
+paru -S glances
+sudo pacman -S hddtemp
+paru -Ss hto
+paru -Ss htop
+clear
+sudo pacman -Ss htop
+sudo pacman -Ss htop-vim
+sudo pacman -S htop-vim neohtop
+htop
+clear
+neohtop
+paru -Rcns neohtop
+sudo pacman -Ss glances
+paru -Ss glances
+clear
+glances
+glances
+qclear
+paru -Rcns glances
+clear
+htop
+man htop
+clear
+cd .config
+cd htop
+ls
+nvim htoprc 
+clear
+htop
+htop
+pkill htop
+clear
+exit
+btop
+clear
+exit
+sudo pacman -S conky
+conky 
+clear
+Xwayland --help
+Xwayland conky
+clear
+conky 
+tldr conky
+man conky
+man conky
+conky --display
+conky --display wayland
+clear
+conkey --hep
+man conkey
+man conky
+conky -X
+conky -x
+
+conky --help | fzf
+conky --display=Wayland
+clear
+paru -Rcns conky
+clear
+exit
+mkdir .config/conky
+sudo pacman -S conky
+sudo pacman -Ss conky
+clear
+exi
+clear
+nvim .config/conky/conky.conf
+clear
+sudo pacman -S conky
+clear
+conky
+clear
+nvim .config/conky/conky.conf 
+conky
+clear
+conky
+clear
+nvim .config/conky/conky.conf 
+rm -rf .config/conky
+exit
+exit
+/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1 &
+clear
+exit
+which polkit-gnome-authentication-agent-1
+pacman -Ql polkit-gnome | grep authentication-agent
+conky
+conky
+conky
+clea
+clea
+rclear
+clear
+conky
+conky
+clear
+sudo pacman -Rcns conky
+clear
+sudo pacman -Ss stacer
+paru -Ss stacer
+paru -S stacer-bin
+clear
+pkill stacker
+clear
+pkill stacer
+clear
+sudo stacer
+stacer
+clear
+sudo pacman -S polkit
+sudo pacman -Ss polkit
+sudo pacman -S polkit-gnome
+clear
+stacer
+clear
+exit
+steam
+pkill steam
+clear
+lsblk
+sudo ntfsfix -d /dev/sdb1
+steam
+pkill steam
+clear
+exit
+exit
+exit
+sudo pacman -S flameshot
+python
+exit
+powermenu
+clear
+exit
+clear
+clear
+exit
+qsh
+qsh
+python
+clear
+exit
+exit
+python
+exit
+qtile cmd-obj -o cmd -f eval -a '[ (w.get_wm_class(), w.name) for g in qtile.groups for w in g.windows ]'
+clear
+exit
+python
+exit
+qtile cmd-obj -o window -f info
+clear
+qtile cmd-obj -o core -f get_inputs
+clear
+qtile --help
+clear
+python
+clear
+qtile
+qtile run-cmd
+qtile run-cmd get_screen_info()
+qtile run-cmd get_screen_info
+clear
+qtile cmd-obj -o screen -f ifno
+qtile cmd-obj -o screen -f info
+clear
+qtile cmd-obj -o screen -f doc
+clear
+python
+sudo pacman -S lswt
+sudo pacman -Ss lswt
+paru -Ss lswt
+sudo pacman -Ss wlrctl
+paru -Ss wlrctl
+clear
+sudo pacman -S wayland-utils
+wayland-info
+wayland-info | fzf
+clear
+clear
+python
+qtile cmd-obj -o cmd -f get_windows
+clear
+qtile cmd-obj -o cmd -f get_windows
+clear
+qtile shell
+clear
+qitle shell
+clear
+qtile shell
+clear
+qtile shell
+clear
+qtile shell
+clear
+qtile shell
+clear
+ls
+clear
+sudo pacman -Ss qtile
+sudo pacman -S qtile-extras-git
+clear
+qtile shell
+ls -la ~/.cache/qtile/
+pgrep -a qtile
+echo "$XDG_RUNTIME_DIR"
+clear
+ls -la /run/user/1000/
+clear
+find /run/user/1000 ~/.cache/qtile -name '*qtile*' -o -name '*socket*' 2>/dev/null
+cat /proc/1136/environ | tr '\0' '\n' | grep -E 'QTILE|XDG_RUNTIME_DIR'
+ps -fp 1136
+grep -nE 'socket|ipc|wmname|backend' ~/.config/qtile/config.py
+tr '\0' ' ' < /proc/1136/cmdline
+ls -l /proc/1136/fd
+clear
+nvim .config/qtile/config.py
+cd .config/hypr
+ls
+nvim hyprland.conf 
+steam
+ls
+journalctl --user -b | grep -i qtile
+journalctl --user -b | grep -i qtile | wl-copy --clipboard
+journalctl --user -b | grep -i qtile | wl-copy
+nvim
+exit
+cd .config/hypr
+clear
+journalctl --user -b | grep -i qtile
+journalctl --user -b | grep qtile
+clear
+journalctl --user -b | grep -i qtile | tail 100
+journalctl --user -b | grep -i qtile | tail -n 100
+journalctl --user -b | grep -i qtile | tail -n 10
+journalctl --user -b | grep qtile | tail -n 10
+clear
+fzf
+clear
+paru -Ss wephyr
+paru -Ss phyr | grep wayalnd
+paru -Ss phyr | grep wayland
+paru -Ss phyr
+hyprctl --help
+clear
+tldr hyprctl
+tldr --update
+tldr hyprctl
+hyprctl activewindow
+cd .local/share/applications
+ls
+ls
+z /usr/share
+ls
+cd appliations
+fzf
+cd appliations
+cd applications/
+clear
+cat easyeffects.desktop
+cat com.github.wwmm.easyeffects.desktop 
+
+clear
+cat com.github.wwmm.easyeffects.desktop 
+pavucontrol
+easyeffects
+spf
+exit
+sudo pacman -S foliate
+foliate
+sudo pacman -Rcns foliate
+clear
+fx
+clear
+exit
+lsblk
+sudo ntfsfix -d /dev/sda1
+clear
+clear
+exit
+lsblk
+clear
+z main
+ls
+clear
+la
+clear
+lah
+cd media
+ls
+cd ..
+sudo rm -rf media
+clear
+lah
+cd projects
+ls
+lah
+cd repos
+ls
+clear
+lah
+clear
+lah
+dua
+cd fre
+lah
+cd src
+lah
+nvim main.rs 
+cd ..
+clear
+ls
+cd ..
+lah
+rm -rf fre
+gh repo list
+gh repo delete fre
+clear
+exit
+z main
+ls
+clear
+ls
+cd emulators
+z applications
+cd ..
+cd .local/share/applications
+clear
+ls
+clear
+lah
+cat Overwatch.desktop 
+lah
+cp Overwatch.desktop ESDE.desktop
+nvim ESDE.desktop 
+clear
+ls
+clear
+exit
+z emulators
+ls
+./launch.sh es-de
+clear
+nvim launch.sh 
+lah
+mv es-de.AppImage esde.AppImage
+clear
+exit
+trash
+trash list
+trash-list
+clear
+xit
+exit
+	api_url="https://gitlab.com/api/v4/projects/es-de%2Femulationstation-de/releases/permalink/latest"
+	echo "Fetching esde.AppImage: $api_url"
+	api_json=$(curl -sfL "$api_url")
+	download_url=$(echo "$api_json" | jq --raw-output \
+		'.assets.links[] | select(.name |
+		endswith("64.AppImage")) | .direct_asset_url' |
+		head -n 1)
+echo $api_json | jq
+clear
+echo $api_json | jq | wl-copy
+exit
+ls
+clear
+ls
+cd ES-DE
+clear
+ls
+fzf
+nvim settings/es_settings.xml 
+clear
+exit
+z storage
+ls
+clear
+z emulators
+ls
+clear
+lah
+cd ..
+lah
+cd emulators
+lah
+clear
+ls
+cd ES-DE/
+ls
+lah
+cd ..
+clear
+ls
+exit
+ls
+clear
+exit
+rm -rf ES-DE/
+clear
+ls
+ls
+clear
+ls
+clear
+clear
+clear
+lah
+clear
+clear
+lah
+lah
+rm clear
+rm ear
+clear
+lah
+ear
+clear
+lah
+clear
+lah
+./launch.sh es-de
+./launch.sh esde
+clear
+clear
+./launch.sh esde
+clear
+nvim launch.sh 
+nvim update.sh
+./update.sh
+ls
+nvim update.sh 
+clea
+clear
+./launch.sh
+./launch.sh es-de
+clear
+lah
+clea
+clear
+nvim launch.sh 
+./esde.AppImage 
+chmod +x esde.AppImage 
+./esde.AppImage 
+clear
+./esde.AppImage 
+uname -m
+file esde.AppImage
+od -An -tx1 -N4 esde.AppImage
+ls -lh esde.AppImage
+clear
+nvim update.sh 
+./update.sh
+clear
+lah
+clear
+ls
+clear
+lah
+cd .config
+ls
+lah
+cd ..
+clear
+lah
+clear
+clear
+nvim launch.sh 
+clear
+nvim launch.sh 
+exit
+clear
+cd .local/share/applications
+ls
+nvim ESDE.desktop 
+z emulators
+ls
+clear
+ls
+clear
+mv retroarch.AppImage ES-DE/Emulators/RetroArch.AppImage
+clear
+ls
+clear
+ls
+cd .cofnig
+ls
+cd .config
+ls
+rm -rf retroarch/
+clear
+exit
+cd .config
+rm -rf retroarch
+clear
+exit
+z retroarch
+ls
+clear
+ls
+cd ..
+cd ..
+cd ES
+cd ES-DE
+ls
+cd ..
+clear
+ls
+cd es-de
+ls
+lah
+cd ..
+ls
+clear
+ls
+cd ES-DE/
+ls
+cd Emulators/
+ls
+rm -rf RetroArch\'
+rm -rf 'RetroArch\'
+ls
+mkdir RetroArch
+mv RetroArch.AppImage RetroArch
+clear
+exit
+cd .config
+fzf
+z emu
+./launch.sh ES-DE/Emulators/RetroArch/RetroArch.AppImage
+./launch.sh ES-DE/Emulators/RetroArch/RetroArch
+clear
+./launch.sh ES-DE/Emulators/RetroArch.AppImage 
+./launch.sh ES-DE/Emulators/RetroArch/RetroArch.AppImage
+./launch.sh ES-DE/Emulators/RetroArch/RetroArch
+fzf
+clear
+ls
+cd ES-DE/
+fzf
+clear
+exit
+z ROMs
+ls
+cd bio
+sl
+clear
+ls
+ced ..
+ls
+cd ..
+ls
+cd ..
+ls
+cd ROMs
+ls
+clear
+ls
+cd emulators
+ls
+cd ..
+ls
+rm -rf emulators/
+z emu
+ls
+cd ..
+ls
+clear
+ls
+cd ESDE
+ls
+clear
+ls
+cd Emulators/
+ls
+clear
+lah
+cd ..
+ls
+clear
+ls
+cd ES-DE
+ls
+cd custom_systems/
+ls
+nvim es_systems.xml 
+clear
+lha
+clear
+exit
+rm -rf ES-DE/
+exit
+z emu
+ls
+cd .config
+ls
+cd retroarch/
+ls
+exit
+z Emu
+ls
+cd ES-DE/Emulators/
+chmod +x retroarch 
+clear
+exit
+cd .local/share/applications/
+rm -rf es-de-portable.desktop 
+exit
+ls
+fzf
+z emulators
+cd .config
+ls
+cd retroarch/
+ls cores/
+l;s
+clear
+fzf
+clear
+ls
+cd downloads
+ls
+cd ..c
+lear
+lsclear
+lsclear
+cd assets
+ls
+cd ..
+clear
+lah
+cd assets/
+ls
+cd ..
+clear
+find -type f -name '.so'
+find -type f -name 'core'
+find -type f -name core
+find -type f -name so
+find -type f -name lrp
+tldr find
+find -type f -name '*.so"
+find -type f -name '*.so'
+find -type f -name '*.xml'
+clear
+fzf
+clear
+exit
+clear
+exit
+curl -fL https://buildbot.libretro.com/nightly/linux/x86_64/latest
+clear
+exit
+z emu
+./launch.sh retroarch
+./upate.sh
+./update.sh 
+ls
+nvim update.sh
+./update.sh
+ls
+cd RetroArch-Linux-x86_64/
+ls
+cd  ..
+ls
+rm -rf RetroArch-Linux-x86_64/
+clear
+ls
+cd .config
+ls
+cd retroarch/
+cd cores
+ls
+clear
+ls
+cd ..
+cd ..
+cd ..
+./update.sh
+./update.sh
+ls
+cd RetroArch-Linux-x86_64/
+cd ..
+ls
+fzf
+rm -rf RetroArch-Linux-x86_64/
+clear
+z cores
+ls
+fzf
+fzf
+fzf
+clear
+exit
+z cores
+fzf
+z cores
+fzf
+z ROMs
+ls
+fzf
+cd ..
+ls
+cd ..
+ls
+cd es-de
+lah
+cd ..
+cd ROMs
+ls
+fzf
+cd ps2
+ls
+clear
+lah
+z emu
+./launch.sh esde
+tldr esde.AppImage
+./launch.sh esde
+clear
+./launch.sh esde
+./launch.sh esde
+./launch.sh -L .config/retroarch/cores ROMs/ps2/baldurs-gate-dark-alliance.iso 
+./launch.sh retroarch -L .config/retroarch/cores ROMs/ps2/baldurs-gate-dark-alliance.iso 
+clear
+exit
+./launch.sh retroarch -L .config/retroarch/cores ROMs/ps2/baldurs-gate-dark-alliance.iso 
+z emu
+./launch.sh retroarch -L .config/retroarch/cores ROMs/ps2/baldurs-gate-dark-alliance.iso 
+./launch.sh retroarch -L .config/retroarch/cores/pcee2_libretro.so ROMs/ps2/baldurs-gate-dark-alliance.iso 
+./launch.sh retroarch -L .config/retroarch/cores/pcee2_libretro.so "ROMs/ps2/baldurs-gate-dark-alliance.iso"
+ls -la .config/retroarch/cores | grep pcee2
+./retroarch.AppImage -L "$PWD/.config/retroarch/cores/pcee2_libretro.so" "$PWD/ROMs/ps2/baldurs-gate-dark-alliance.iso"
+./retroarch.AppImage -L "$PWD/.config/retroarch/cores/pcsx2_libretro.so" "$PWD/ROMs/ps2/baldurs-gate-dark-alliance.iso"
+./retroarch.AppImage -L "$PWD/.config/retroarch/cores/pcsx2_libretro.so" "$PWD/ROMs/ps2/baldurs-gate-dark-alliance.iso"
+./retroarch.AppImage -L "$PWD/.config/retroarch/cores/pcee2_libretro.so" "$PWD/ROMs/ps2/baldurs-gate-dark-alliance.iso"
+./retroarch.AppImage 
+./launch.sh retroarch --verbose -L "$PWD/.config/retroarch/cores/pcee2_libretro.so" "$PWD/ROMs/ps2/baldurs-gate-dark-alliance.iso" 2>&1 | tee /tmp/retroarch.log
+./retroarch.AppImage --verbose -L "$PWD/.config/retroarch/cores/pcee2_libretro.so" "$PWD/ROMs/ps2/baldurs-gate-dark-alliance.iso" 2>&1 | tee /tmp/retroarch.log
+clear
+exit
+file ROMs/ps2/baldurs-gate-dark-alliance.iso
+ls -lah ROMs/bios/pcsx2/bios/
+cd es-de
+ls
+cd ROMs
+ls
+cd bios/
+ls
+cd pcsx2/
+ls
+clear
+ls
+cd resources/
+ls
+cd ...
+cd ../../../
+cd ../../
+rm -rf es-de
+cd ROMs
+ls
+cd bios
+ls
+cd pcsx2
+ls
+clear
+ls
+cd ../../../
+clear
+ -lah ROMs/bios/pcsx2/bios/
+ls -lah ROMs/bios/pcsx2/bios/
+ls -lah ROMs/bios/pcsx2/
+exit
+z bios
+ls
+cd pcsx2
+mkdir bios
+z ROms
+ls
+cd ps2
+cd ..
+cd bios
+clear
+ls
+mkdir ps2
+mv pcsx2/ ps2
+cd .config
+ls
+cd retroarch/
+ls
+nvim retroarch.cfg 
+clear
+exit
+python /home/tuxy/Generate_Blog_Report.py 
+cp /tmp/opencode/blog_report_final.docx .
+clear
+paru -Ss abiword
+paru -S abiwaord
+sudo pacman -S abiword
+sudo pacman -S libwpg libwps link-grammar telepathy-glib
+sudo pacman -S libreoffice
+paru -Ss times | grep roman
+paru -S ttf-times-new-roman
+paru -S ttf-times-new-roman
+clear
+sudo pacman -Ss opencode
+paru -Ss opencode
+sudo pacman -S opencode
+opencode
+nvim
+sudo pacman -Ss amsmath
+sudo pacman -S texlive-latex
+sudo swapon /dev/linux/swap
+cd Downloads
+ls
+clear
+ls
+clear
+ls
+mv Final\ Fantasy\ III\ \(USA\).zip final-fantasy-3.zip
+cd Downloads
+ls
+unzip Final\ Fantasy\ VI\ Advance\ \(USA\).zip 
+clear
+exit
+cd Downlaods
+ls
+z Downl
+ls
+clear
+exit
+cd Downloads
+ls
+tldr 7z
+7z x Final\ Fantasy\ *.7z
+lah
+yazi
+yazi
+mv Downloads/final-fantasy-9.nsp /run/media/tuxy/main/emulators/ROMs/switch/
+clear
+exit
+exit
+cd Downloads/
+ls
+rm -rf FIN*
+lah
+clear
+ls
+rm -rf fina*
+clear
+ls
+rm -rf Fin*
+clear
+ls
+lsblk
+clear
+lah
+clear
+ls
+ls
+7z x Castlevania\ -\ Symphony\ of\ the\ Night\ \(USA\).7z 
+7z x Castlevania\ -\ Symphony\ of\ the\ Night\ \(USA\).7z 
+clear
+ls
+7z x Castlevania\ -\ Symphony\ of\ the\ Night\ \(USA\).7z 
+clear
+cd Castlevania\ -\ Symphony\ of\ the\ Night\ \(USA\)/
+ls
+clear
+ls
+yzi
+yazi
+clear
+ls
+mv castlevania-symphony-of-the-night-disc-1\).bin castlevania-symphony-of-the-night-disc-1.bin
+ls
+mv castlevania-symphony-of-the-night-disc-2\).bin castlevania-symphony-of-the-night-disc-2.bin
+mv * /run/media/tuxy/main/emulators/ROMs/psx/
+clear
+exit
+cd Downloads/
+ls
+unrar x FINAL\ FANTASY\ VIII\ Remastered\ \(NSP\)\(eShop\).rar 
+sudo pacman -S unrar
+unrar x FINAL\ FANTASY\ VIII\ Remastered\ \(NSP\)\(eShop\).rar 
+ls
+mv FINAL\ FANTASY\ VIII\ Remastered\ \[01008B900DC0A000\]\[v0\].nsp final-fantasy-8-remasterd.nsp
+mv final-fantasy-8-remasterd.nsp /run/media/tuxy/main/emulators/ROMs/switch/
+ls
+clear
+ls
+cd .config
+ls
+cd Projects
+clea
+rls
+z main
+ls
+cat .config/qtile/config.py | bat
+clewar
+sudo ntfsfix -d /dev/sda1
+clear
+sudo ntfsfix -d /dev/sda1
+clear
+lsblk
+sudo ntfsfix -d /dev/sdb1
+ssh tuxy@homelab
+ssh tuxy@homelab
+clear
+lah
+clear
+lah
+clear
+lah
+clear
+lah
+z main
+ls
+clear
+ls
+z main
+cd /run/media/tuxy
+ls
+sudo ntfsfix -d /dev/sdb1
+lsblk
+sudo ntfsfix -d /dev/sdc1
+clear
+cd main
+ls
+z main
+ls
+clear
+lsblk
+lsbolk
+lsblk
+clear
+z main
+z emu
+ls
+rm -rf 3
+ls
+clear
+ls
+rm -rf es-de
+clear
+lah
+./launch.sh retroarch -v
+clear
+exit
+clear
+z emu
+ls
+./launch.sh esde
+./launch.sh esde
+clear
+lha
+lah
+./launch.sh esde.AppImage 
+./launch.sh esde
+ls -lh esde.AppImage
+file esde.AppImage
+./esde.AppImage --appimage-extract
+nvim launch.sh 
+./launch.sh esde
+lah
+cd squashfs-root/
+ls
+cd ..
+ls
+clear
+lah
+rm -rf squashfs-root
+clear
+ls
+rm -rf AppDir/
+clear
+lha
+lah
+./launch.sh esde
+./esde.AppImage 
+nvim
+cd .ssh/
+ls
+nvim config
+clear
+ssh tuxy@homealb
+ssh tuxy@homelab
+clear
+z main
+ls
+cd Projects
+ls
+cd projects
+ls
+cd repos
+ls
+clear
+ls
+cd mpos
+ls
+lah
+clear
+ls
+pydoc
+clear
+ls
+
+pydoc proc/schedule.py 
+clear
+lah
+clear
+find
+clear
+ls
+clear
+lah
+ls proc
+mkdir -p docs
+python -m pydoc -w proc.proc
+python -m pydoc -w proc.schedule
+touch proc/__init__.py
+python -m pydoc -w proc.schedule
+ls proc
+./launch.sh esde
+sudo pacman -syu
+sudo pacman -Syu
+sudo pacman -Syu
+z emu
+./launch.sh esde
+flameshot
+flameshot gui 
+flameshot gui 
+satty
+clear
+exit
+ssh tuxy@homelab
+clear
+z repos
+ls
+cd mpos
+ls
+cd docs
+ls
+cd ..
+clear
+ls
+clear
+ls
+cd proc
+ls
+clea
+nvim proc.py 
+hyprshot -m region --raw | satty --filename 
+paru -S satty
+hyprshot -m region --raw | satty --filename -
+hyprshot -m window --raw | satty --filename -
+hyprshot -m window -m active --raw | satty --filename -
+clear
+clear
+ls
+clear
+ls
+clear
+lah
+clear
+clear
+cd .config
+ls
+cd hypr
+ls
+nvim hyprland.conf 
+lazygit
+clear
+exit
+nvim
+git pull
+layzgit
+sudo pacman -S lazygit
+lazygit 
+nvim
+lazygit
+clear
+lazygit
+nvim proc/proc.py 
+clear
+ls
+exit
+ssh tuxy@homelab
+ssh tuxy@100.123.164.83 
+clear
+curl -Iv https://homelab.tailef68e6.ts.net
+curl -Iv https://homelab.tailef68e6.ts.net
+clear
+exit
+tldr envycontrol
+sudo envycontrol -s hybrid
+sudo reboot now
+sudo brightnessctl s 70%
+nvim
+python -m pydoc -w proc.proc
+python -m pydoc -s proc.proc
+python -m pydoc -b proc.proc
+clear
+nvim
+exit
+hyprshot -m region --raw | satty --filename -
+hyprshot -m region --raw | satty --filename -
+hyprshot -m region --raw | satty --filename -
+hyprshot -m region --raw | satty --filename -
+hyprshot -m region --raw | satty --filename -
+hyprshot -m region --raw | satty --filename -
+sudo ntfsfix -d /dev/sdc1
+lslbk
+lsblk
+sudo ntfsfix -d /dev/sdb1
+clear
+z mpos
+ls
+rm -rf *.html
+clear
+cd proc
+ls
+cd ..
+python -m pydoc
+python -m pydoc proc -p
+python -m pydoc proc -p 3000
+python -m pydoc proc -p 8080
+clear
+python -m pydoc proc -b -p 8080
+python -m pydoc -b -p 8080
+ls
+rm -rf docs
+cd proc
+ls
+rm -rf __pycache__/
+cd ..
+clear
+ls
+rm -rf __pycache__/
+python -m pydoc -b -p 8080
+cclear
+clear
+ls
+nvim proc/__init__.py 
+python -m pydoc -b -p 8080
+clear
+lazygit
+lazygit
+exit
+z mpos
+lazygit
+clear
+exit
+clear
+exit
+sudo blkid
+clear
+clear
+sudo nvim /etc/udev/rules.d/usb_automount.rules
+clear
+exit
+sudo pacman -S autofs
+sudo pacman -Ss autofs
+paru -Ss autofs
+sudo pacman -S udisks2 ntfs-3g ntfsprogs exfatprogs dosfstools vim
+clear
+sudo pacman -Fy
+clear
+sudo pacman -Syu
+udiskctl mount -b /dev/sda1 --no-user-interaction
+sudo pacman -S udiskctl
+sudo pacman -Ss udiskctl
+sudo pacman -Ss udisk
+clear
+clear
+sudo pacman -Ss udisk
+sudo pacman -S udisk2-lvm2 udisk2-docs
+sudo pacman -S udisk2-lvm2 udisk2-docs
+sudo pacman -S udisk2-docs
+sudo pacman -Sy udisk2-docs
+clear
+sudo pacman -S udisk2
+sudo pacman -S udisk
+sudo pacman -Qs udisk
+sudo pacman -Ss udisk
+sudo pacman -S udisk-docs
+clear
+man udisk
+clear
+paru -S udisk2-docks
+paru -S udisk2-docs
+paru -Ss udisk2-docs
+paru -Ss udisk2
+paru -Sy
+paru -Ss udisk2
+clear
+udiskctl
+udisksctl mount
+udisksctl mount -b /dev/sda1 --no-user-interaction
+umount /run/media/tuxy/main
+udisksctl mount -b /dev/sda1 --no-user-interaction
+clear
+udisksctl mount -b /dev/sdb1 --no-user-interaction
+clear
+exit
+lsblk
+sudo systemctl enable --now udiskctl
+sudo systemctl enable --now udiskctl
+sudo systemctl enable --now udisks2.service 
+clear
+udisksctl --help
+udisksctl status
+clear
+clear
+clear
+clear
+exit
+z main
+clear
+lsblk
+udiskctl mount -b /dev/sda1 --no-user-interaction
+udisksctl mount -b /dev/sda1 --no-user-interaction
+udisksctl status
+clear
+lsblk
+clear
+lsblk
+clear
+sudo nvim /etc/polkit-1/rules.d/50-udisks-storage.rules
+xsel -o --clipboard
+clear
+sudo su
+clear
+sudo -i
+nvim
+clear
+cat test
+sudo cat test
+sudo -i
+clear
+cd /etc
+ls
+cd polkit-1/
+ls
+cd rules.d/
+ls
+clear
+ls
+cd rules.d
+sudo cd rules.d
+clear
+ls
+cd rules.d/
+ls
+clear
+sudo -i
+sudo gpasswd -a $USER storage
+clear
+udisksctl monitor
+clear
+exit
+id -nG
+udisksctl mount -b /dev/sda1
+udisksctl monitor
+clear
+udisksctl monitor
+clear
+tuxy
+clear
+tmux
+sudo pacman -S udiskie
+udiskie --automount --notify 
+clear
+nvim .config/autostart.sh
+clear
+nvim autostart.
+nvim .config/autostart.sh
+clear
+exit
+lsblk
+udisksctl --help
+udisksctl status
+udisksctl mount --help
+udisksctl mount -b /dev/sda1
+lah
+clear
+ls
+clear
+udisksctl status
+lsblk
+z bios
+ls
+nvim prod.keys 
+clear
+z down
+ls
+mv Firmware.23.0.1.zip firmawre-23.zip
+mv firmawre-23.zip /run/media/tuxy/main/emulators/ROMs/bios/
+clear
+exit
+ls -l /run/media/tuxy/main/emulators/.config/ES-DE/Emulators/eden
+exit
+cd Downloads
+ls
+unzip Dragon\ Ball\ Z\ -\ Attack\ of\ the\ Saiyans\ \(USA\)\ \(En\,Fr\)\ \(Beta\).zip 
+mv Dragon\ Ball\ Z\ -\ Attack\ of\ the\ Saiyans\ \(USA\)\ \(En\,Fr\)\ \(Beta\).nds dragon-ball-z-attack-of-the-saiyans.nds
+clear
+mv dragon-ball-z-attack-of-the-saiyans.nds /run/media/tuxy/main/emulators/ROMs/nds/
+sudo brightnessctl -s 70%
+sudo brightnessctl -s 100%
+clear
+sudo brightnessctl -s max
+sudo brightnessctl -s 70%
+sudo brightnessctl -s 50%
+sudo brightnessctl set 50%
+sudo brightnessctl set 100%
+clear
+sudo envycontrol -s hybrid
+sudo reboot now
+nvim
+nvim
+lah ES-DE/Emulators
+chmod +x ES-DE/Emulators/eden
+clear
+lah
+clear
+ls
+clear
+lah
+clear
+nvim
+./launch.sh eden
+./launch.sh eden
+./launch.sh eden
+clear
+./launch.sh esde
+./launch.sh esde
+./launch.sh esde
+./launch.sh esde
+clear
+ls $EXT_STORAGE 
+clear
+exit
+cd .cofnig
+lsclear
+clear
+cd .config
+ls
+nvim
+clear
+cd shell
+ls
+nvim env.sh 
+clear
+exit
+lsblk
+clear
+exit
+pkill eden
+clear
+xit
+z retro
+ls
+cd shaders
+fzf
+fzf
+clear
+find . -type f -name "ps1"
+find . -type f -name "psx"
+find
+find | grep "ps1"
+find | grep "psx"
+find | grep "ps1" | grep "preset"
+find | grep "ps1" | grep "presets"
+find | grep "psx" | grep "presets"
+cd presets
+clear
+ls
+cd shaders_slang/
+ls
+cd presets
+clear
+lah
+clear
+find | grep "psx"
+find | grep "ps1"
+z down
+ls
+clear
+ls
+lazygit
+clear
+nvim
+clear
+exit
+ls
+clear
+ls
+ls
+cd Downloads
+ls
+clear
+ls
+rm -rf infinity-strash-dragon-quest-the-adventure-of-dai.nsp
+rm -rf *-dlc*.nsp
+clear
+ls
+rm -rf * .nsp
+clear
+ls
+ls
+clear
+rm -rf *.nsp
+cear
+ls
+clear
+ls
+exit
+z down
+ls
+clear
+exit
+sudo swapon /dev/linux/swap
+lsblk
+exit
+exit
+exit
+exit
+exit
+ttyper
+clear
+exit
+winstash
+clear
+exit
+clear
+exit
+exit
+exit
+exit
+exit
+exit
+sudo pacman -Ss mpris
+sudo pacman -S mpv-mpris
+sudo pacman -S qt6mpris
+clear
+exit
+paru -Ss mpris
+paru -Ss mpris | gtk
+paru -Ss mpris | grep gtk
+clear
+exit
+sudo pacman -Ss qt6
+sudo pacman -Ss qt6-base
+clear
+sudo pacman -S plasma
+clear
+exit
+paru -S vivaldi
+z proje
+ls
+cd repso
+sl
+cd respo
+cd repos
+ls
+cd blog
+ls
+nvim
+exit
+lsblk
+clear
+exit
+cd /run/media/tuxy
+ls
+cd GUDDU\ 08/
+ls
+clear
+cd English\ Music/
+ls
+cd ..
+dua
+cd ..
+ls
+clear
+exit
+lsblk
+clear
+exit
+pkill steam
+clear
+sudo ntfsfix -d /dev/sda1
+clear
+pkill cs2
+clear
+sudo swapon /dev/linux/swap
+sudo swapon /dev/linux/swap
+lsblk
+btop
+clear
+eit
+sudo ntfsfix -d /dev/sda1
+sudo pacman -S python-wayland python-wlroots
+sudo pacman -Ss python-wayland python-wlroots
+sudo pacman -Ss python-wayland
+clear
+fc-list | grep 
+fc-list | grep jetbrains
+fc-list
+fc-list | fzf
+exit
+exit
+tldr curl
+tldr curl
+clear
+exit
+t
+t
+t
+t
+t
+t
+t
+t
+t
+t
+t
+t
+t
+t
+t
+sss
+t
+s
+s
+s
+s
+s
+sudo pacman -Ss portal
+clear
+cd .cofnig
+clear
+ls
+cd .config
+ls
+clear
+ls
+clear
+ls
+cd st
+clear
+ls
+cd patches
+ls
+clear
+ls
+lah
+clear
+lazygit
+clear
+lah
+nvim config.h
+clear
+nvim
+mkdir patches
+clear
+ls
+cd patches
+curl -fL https://st.suckless.org/patches/scrollback-reflow-standalone/st-scrollback-reflow-standalone-extended-0.9.3.diff
+ls
+curl -fL https://st.suckless.org/patches/scrollback-reflow-standalone/st-scrollback-reflow-standalone-extended-0.9.3.diff -o st-scrollback-reflow-standalone-extended-0.9.3.diff
+ls
+clear
+ls
+cd ..
+git apply patches/*
+nvim config.def.h
+clear
+git apply patches/*
+grep -n -A20 -B20 'config.def.h' patches/*
+sed -n '455,490p' config.def.h
+clear
+sed -n '455,490p' config.def.h
+sed -n '460,480p' config.def.h
+clear
+sed -n '460,480p' config.def.h
+git log -1 --oneline
+clear
+clear
+ls
+grep -n -A25 -B15 'ascii_printable\|scrollback_lines' patches/*
+clear
+git diff
+clear
+git apply --check patches/*
+git diff --no-ext-diff --no-index /dev/null patches/*
+clear
+ls
+clear
+nvim config.def.h
+git apply patches/*
+clear
+nvim config.def.h
+clear
+git apply --check patches/*
+git apply  patches/*
+clear
+ls
+nvim config.def.h
+git apply  patches/*
+clear
+lah
+clear
+lah
+nvim config.def.h
+sudo make install
+clear
+sudo make clean
+sudo make install
+grep -n "scrollback_lines" config.def.h config.h st.c st.h
+sudo make
+clear
+ls
+lah
+clear
+lah
+rm -rf config.h
+clear
+cp config.def.h
+cp config.def.h config.h
+ls
+clear
+ls
+sudo make install
+clear
+exit
+`sh for i in {41..46}; do printf "\e[${i}m "; done; echo -e "\e[0m" `
+clear
+exit
+`sh for i in {41..46}; do printf "\e[${i}m "; done; echo -e "\e[0m" `
+clear
+tldr bash
+bash --norc
+exit
+`sh for i in {41..46}; do printf "\e[${i}m "; done; echo -e "\e[0m" `
+`sh for i in {41..46}; do printf "\e[${i}m "; done; echo -e "\e[0m" `
+clear
+bash
+clear
+sudo pacman -Syu
+sudo timeshift-gtk
+lsbkl
+lsblk
+clear
+clear
+exit
+clear
+exit
+helium
+exit
+cd .cofnig
+clear
+cd .config
+ls
+cd qtile
+ls
+rm -rf config.py.bak 
+mv config.py config.py.bak
+clear
+exit
+	setxkbmap -option caps:escape &
+exit
+cd .cofnig
+clear
+ls
+cd .config
+clear
+ls
+cd qtile
+clear
+ls
+rm -rf 3
+clear
+ls
+cat config.py | xsel --clipboard
+ls
+clear
+ls
+rm -rf config.py
+clear
+cp config.py.bak config.py
+clear
+ls
+clear
+ls
+nvim config.py
+clear
+cd .config
+ls
+cd qtile
+ls
+clear
+ls
+nvim config.py
+clear
+cd .config
+ls
+clear
+ls
+cd qtile
+ls
+rm -rf config.py
+	setxkbmap -option caps:escape &
+exit
+exit
+clear
+ls
+cd .cofnig
+clear
+ls
+cd .config
+clear
+ls
+clear
+ls
+cd qtile
+clear
+ls
+nvim config.py
+exit
+clear
+cd .cofig
+clear
+ls
+cd .config
+ls
+cd qtile
+nvim config.py
+qtile check
+cd .config
+ls
+cd qtile
+clear
+ls
+nvim config.py
+clear
+clear
+paru -Ss picom
+clear
+paru -Ss picom
+clear
+exit
+clear
+exit
+clear
+exit
+qtile check
+clear
+exit
+qtile check
+exit
+qtile check
+sudo pacman -S mypy
+sudo pacman -Sy mypy
+sudo pacman -Syu
+sudo pacman -Scc
+sudo pacman -Syu
+sudo pacman -Rcns libvirt virt-manager
+clear
+sudo pacman -Rcns plasma
+clear
+sudo pacman -Syu
+sudo pacman -Rcns dnsmasq
+clear
+sudo pacman -S tailscale
+sudo cp -a /var/lib/pacman/local   /var/lib/pacman/local.backup
+sudo pacman -Syyu
+cd /var/lib/pacman
+clear
+ls
+rm -rf local
+sudo rm -rf local
+sudo pacman -Syu
+sudo pacman -Syuu
+sudo ls -la /var/lib/pacman/local/7zip-26.05-1/
+clear
+clear
+ls
+cd local.backup/
+ls
+clear
+ls
+cd ..
+clea
+cd local
+ls
+clear
+ls
+sudo pacman -SYu
+sudo pacman -Syu
+tldr pacman
+sudo pacman -Scc
+sudo pacman -Syu
+sudo pacman -Syu qtile-extras
+sudo pacman -S linux linux-headers
+paru -S gnome
+qtile check
+clear
+clear
+exit
+paru -S xorg
+paru -S xorg xorg-drivers
+clear
+qtile start
+clear
+qtile check
+clear
+cear
+sudo pacman -S linux linux-headers linux-lts linux-cachyos
+sudo reboot now
+nvim
+clear
+nivm
+nvim
+nvim
+xephyr
+clear
+paru -Ss xephyr
+sudo pacman -S xorg-server-xephyr
+Xephyr qtile
+clear
+Xephyr qtile start
+clear
+tldr Xephyr
+Xephyr -br -ac -noreset
+Xephyr -br -ac -noreset -screen 800x600
+clear
+Xephyr qtile 
+Xephyr qtile start
+clear
+exit
+[200~Xephyr -br -ac -noreset -screen 800x600 :1
+Xephyr -br -ac -noreset -screen 800x600 :1
+DISPLAY=:1 qtile start
+clear
+eit
+exit
+DISPLAY=:1 qtile start
+Xephyr -br -ac -noreset -screen 800x600 :1
+clear
+exit
+fastfetch
+clear
+exit
+nvim .ssh/config 
+clear
+exit
+clear
+exit
+clear
+exit
+fc-list | fzf
+exit
+clear
+clear
+ls
+clear
+exit
+nvim
+clear
+cd patches
+wget https://st.suckless.org/patches/gruvbox-material/st-gruvbox-material-0.8.2.diff
+ls
+cd ..
+clear
+lah
+clear
+ls
+clear
+ls
+clear
+git patches/
+git apply patches/*
+git apply patches/st-gruvbox-material-0.8.2.diff
+nvim config.def.h
+nvim config.def.h
+lazygit
+clear
+git apply patches/st-gruvbox-material-0.8.2.diff
+clear
+git apply 
+clear
+ls
+clear
+lah
+cp config.def.h
+clear
+cp config.def.h config.h
+git apply patches/st-scrollback-reflow-standalone-extended-0.9.3.diff
+clear
+git apply patches/st-gruvbox-material-0.8.2.diff
+git diff patches/st-gruvbox-material-0.8.2.diff 
+bat patches/st-gruvbox-material-0.8.2.diff 
+nvim config.def.h
+lazygit
+nvim config.def.h
+git apply patches/st-gruvbox-material-0.8.2.diff
+nvim config.def.h
+git apply patches/st-gruvbox-material-0.8.2.diff
+nvim config.def.h
+git apply patches/st-gruvbox-material-0.8.2.diff
+nvim config.def.h 
+git apply patches/st-gruvbox-material-0.8.2.diff
+nvim config.def.h
+git apply patches/st-gruvbox-material-0.8.2.diff
+git apply --check patches/st-gruvbox-material-0.8.2.diff
+git apply --check patches/st-gruvbox-material-0.8.2.diff -v
+clear
+nvim config.def.h
+git apply --check patches/st-gruvbox-material-0.8.2.diff -v
+clear
+lah
+clear
+ls
+clear
+lah
+patch < patches/st-gruvbox-material-0.8.2.diff 
+nvim config.def.h
+lazygit
+patch < patches/*
+patch < patches/st*
+patch < patches/st-gruvbox-material-0.8.2.diff 
+nvim config.def.h.rej 
+patch < patches/st-gruvbox-material-0.8.2.diff 
+ls
+clear
+lah
+nvim config.def.h.orig 
+patch -p1 --backup --reject-file=changes.rej < changes.diff
+patch -p1 --backup --reject-file=changes.rej < patches/st-gruvbox-material-0.8.2.diff 
+clear
+lah
+nvim config.def.h.rej
+patch --dry-run -p1 < patches/st-gruvbox-material-0.8.2.diff 
+clear
+lah
+nvim config.def.h
+patch < patches/st-gruvbox-material-0.8.2.diff 
+ls
+rm -rf *.orig *.rej
+clear
+lah
+patch -p1 -b -r .rej --verbose < patches/st-gruvbox-material-0.8.2.diff 
+cat .rej
+clar
+clear
+cat .rej
+cat .rej | xsel --clipboard
+clear
+nvim
+patch < patches/st-gruvbox-material-0.8.2.diff 
+patch -p1 -b -r .rej --verbose < patches/st-gruvbox-material-0.8.2.diff 
+cat .rej | xsel --clipboard
+clear
+ls
+nvim config.def.h
+patch < patches/st-scrollback-reflow-standalone-extended-0.9.3.diff 
+clear
+make st
+nvim config.def.h
+make clean
+sudo make clean
+sudo make install
+ls
+nvim
+sudo make install
+clear
+nvim
+sudo make install
+clear
+exit
+exit
+clear
+exit
+clear
+exit
+clear
+clear
+ls
+clear
+ls
+exit
+lah
+clear
+exit
+ls
+claer
+clear
+z st
+clear
+lah
+clear
+exit
+clear
+ls
+clear
+exit
+clear
+exit
+clear
+exit
+sudo make install
+sudo make install
+sudo make install
+exit
+clear
+exit
+z mozilla
+ls
+cd .config
+cd libre
+cd mozilla/
+cd ..
+fzf
+cd librewolf/librewolf/
+ls
+cd 95v8sppd.default-default/
+ls
+cd chrome
+ls
+mv userChrome.css userChrome.css.bak
+clear
+exit
+paru -S termpicker
+termpicker 
+clear
+paru -Rcns termpicker
+clear
+paru -Rcns termpicker-bin 
+clear
+exit
+paru -S librewolf
+clear
+paru -S librewolf
+clear
+librewolf
+clear
+sudo pacman -Rcns librewolf
+sudo pacman -S librewolf
+clear
+paru -Rcns librewolf
+paru -Ss librewolf
+sudo pacman -Ss librewolf
+sudo pacman -S librewolf
+sudo pacman -Scc
+sudo -i
+clear
+nvim pacrecover
+chmod +x pacrecover
+./pacrecover 
+paclog-pkglist /var/log/pacman.log | ./pacrecover >files.list 2>pkglist.orig
+{ cat pkglist.orig; pacman -Slq; } | sort | uniq -d > pkglist
+https://wiki.archlinux.org/title/Pacman/Restore_local_database
+[200~ comm -23 <({ echo base ; expac -l '\n' '%E' base; } | sort) pkglist.orig >> pkglisT
+ comm -23 <({ echo base ; expac -l '\n' '%E' base; } | sort) pkglist.orig >> pkglist
+ comm -23 <({ echo base ; expac -l '\n' '%E' base; } | sort) pkglist.orig >> pkglist
+recovery-pacman() {     pacman "$@"     --log /dev/null     --noscriptlet     --dbonly     --overwrite "*"     --nodeps     --needed; }
+recovery-pacman
+pacman -Sy
+sudo pacman -Sy
+recovery-pacman -S $(< pkglist)
+sudo recovery-pacman -S $(< pkglist)
+sudo -i
+librewolf
+clear
+clear
+exit
+exit
+clear
+z rofi
+nvim config.rasi
+exit
+picom
+cklear
+exit
+paru -Ss pijulius
+paru -S picom-pijulius-ext-git
+paru -S picom-pijulius-next-git
+clear
+picom
+clear
+paru -S picom-pijulius-next-git
+clear
+paru -S picom-pijulius-next-git | xsel --clipboard
+paru -S picom-pijulius-next-git | xsel --clipboard
+sudo pacman -Syu
+paru -S picom-pijulius-next-git
+clear
+pacman -Q libconfig libev cmake meson ruby
+sudo pacman -Dk
+pacman -Q | wc -l
+ls /var/lib/pacman/local/ | head
+sudo cp -a /var/lib/pacman /var/lib/pacman.backup
+sudo du -sh /var/lib/pacman/local
+sudo pacman --rebuild-database
+pacman -Q cmake meson ruby libconfig libev ninja
+command -v cmake
+command -v meson
+command -v ruby
+command -v ninja
+sudo pacman -Syu cmake meson ruby libconfig libev ninja
+sudo pacman -Syu cmake meson ninja ruby libconfig libev
+sudo pacman -Rcns cmake
+sudo pacman -Sy cmake
+sudo pacman -S cmake
+sudo pacman -S cppdap
+sudo pacman -S cmake meson ninja ruby libconfig libev --overwrite '*'
+paru -S picom-pijulius-next-git
+cd .cofnig
+clear
+cd .config
+ld
+cd picom
+ls
+nvim picom.conf 
+picom &
+picom &
+exit
+exit
+nvim .config/picom/picom.conf 
+exit
+exit
+exit
+exit
+exit
+exit
+exit
+clear
+udiskie --automount --notify 
+kill picom
+clear
+killall picom
+clear
+picom &
+exit
+clear
+exit
+clear
+exit
+sudo pacman -Syu --force
+sudo pacman -Syu
+sudo pacman -Qe
+sudo pacman -Q
+sudo pacman -QE
+sudo pacman -Q --help
+sudo pacman -Ql
+clear
+sudo pacman -Q --help
+sudo pacman -Qd
+sudo pacman -Qe | awk '{print $1}'
+sudo pacman -Sy $(sudo pacman -Qe | awk '{print $1}')
+clear
+sudo pacman -S librewolf
+sudo pacman -Ss helium
+sudo pacman -S helium
+sudo pacman -S helium-browser-bin
+clear
+sudo pacman -Ss thorium
+paru -Ss thorium
+paru -S thorium-browser-avx-bin
+paru -Syu latex
+clear
+exit
+paru -Ss omnisearch
+paru -Ss omni | grep search
+clear
+exit
+paru -S doas
+doas pacman -Syu
+sudo systemctl enable doas
+doas
+clear
+exit
+clear
+clear
+clear
+exit
+clear
+	setxkbmap -option caps:escape &
+lspci -nnk | grep -A 3 -E 'VGA|3D|Display'
+lspci -nnk | grep -A 3 -E 'VGA|3D|Display' | xsel --clipboared
+lspci -nnk | grep -A 3 -E 'VGA|3D|Display' | xsel --clipboard
+cat /proc/driver/nvidia/gpus/0000:01:00.0/power
+clear
+cat /proc/driver/nvidia/gpus/0000:01:00.0/power
+cat /sys/bus/pci/devices/0000:01:00.0/power/control
+cat /sys/bus/pci/devices/0000:01:00.0/power/runtime_status
+cat /proc/driver/nvidia/params | grep -i DynamicPowerManagement
+cat /sys/module/nvidia/parameters/NVreg_DynamicPowerManagement
+ls /sys/bus/pci/devices/0000:01:00.0/power/
+clear
+echo auto | sudo tee /sys/bus/pci/devices/0000:01:00.0/power/control
+cat /sys/bus/pci/devices/0000:01:00.0/power/control
+cat /proc/driver/nvidia/gpus/0000:01:00.0/power
+cat /sys/bus/pci/devices/0000:01:00.0/power/runtime_status
+sudo fuser -v /dev/nvidia*
+sudo systemctl stop nvidia-persistenced.service
+sudo fuser -v /dev/nvidia*
+sudo fuser -v /dev/nvidia*
+echo $XDG_CURRENT_DESKTOP
+echo $XDG_SESSION_TYPE
+glxinfo -B | grep -E 'OpenGL vendor|OpenGL renderer'
+clear
+sudo pacman -S glxinfo
+glxinfo -B | grep -E 'OpenGL vendor|OpenGL renderer'
+sudo pacman -S mesa-utils
+cat /proc/driver/nvidia/gpus/0000:01:00.0/power
+cat /sys/bus/pci/devices/0000:01:00.0/power/runtime_status
+sudo pacman -Syu
+lsusb
+lsusb
+lsusb
+lsusb
+lsusb
+lsusb
+lsusb
+lsusb
+clear
+lsusb
+clear
+sudo pamcan -Syu
+clear
+sudo pacman -Syu
+lsusb
+clear
+exit
+lsusb
+lsusb
+clear
+lsusb
+clear
+exit
+	setxkbmap -option caps:escape &
+exit
+clear
+clear
+clear
+nvidia-smi
+clear
+exit
+easyeffects 
+easyeffects --help
+easyeffects
+sudo pacman -S libcrypto
+sudo pacman -Ss libcrypto
+sudo pacman -S openssl
+sudo pacman -S openssl3
+sudo pacman -Ss openssl3
+sudo pacman -Ss openssl
+clear
+sudo pacman -Ss openssl
+sudo pacman -S lib32-openssl
+sudo pacman -Rcns openssl
+sudo pacman -Rcns openssl
+sudo pacman -R openssl
+tldr pacman
+sudo pacman -U openssl
+clear
+paru -S libcrypto
+paru -Ss libcrypto
+paru -Rcns lib32-openssl
+paru -S openssl openssl-3
+easyeffects 
+touchpad_setup() {     local touchpad="ELAN0787:00 04F3:321A Touchpad";     xinput set-prop "$touchpad" "Synaptics Tap Action" 1 1 1 0 1 3 0;     xinput set-prop "$touchpad" "Synaptics Locked Drags" 1;     xinput set-prop "$touchpad" "Synaptics Two-Finger Scrolling" 1 0;     xinput set-prop "$touchpad" "Synaptics Edge Scrolling" 0 0 0;     xinput set-prop "$touchpad" "Synaptics Scrolling Distance" 90 90;     xinput set-prop "$touchpad" "Synaptics Click Action" 1 2 3;     xinput set-prop "$touchpad" "Device Accel Constant Deceleration" 2.5; }
+touchpad_setup 
+exit
+clear
+cd .cofnig
+clear
+cd .config
+clear
+ls
+clear
+nvim autostart
+clear
+exit
+z down
+ls
+clear
+ls
+lah
+rm -rf *US
+rm -rf free*
+clear
+ls
+rm -rf *US*
+clear
+ls
+clear
+lah
+rm -rf *.mp3
+clear
+sudo timeshift-gtk
+sudo timeshift-gtk 
+timeshift
+z down
+ls
+ls
+mv WhatsApp\ Audio\ 2026-11-12\ at\ 7.53.13\ PM.mp3 chadar-mood.mp3
+clear
+ls
+clear
+ls
+mv chadar-mood.mp3 chadar-mood-slang-hindi.mp3
+mv chadar-mood-slang-hindi.mp3 ../
+ls
+paru -Ss froupbox
+clear
+exit
+sudo pacman -S lib32-libpipewire
+clear
+exit
+paru -Ss bosca
+paru -S boscaceoil
+paru -S boscaceoil
+sudo pacman -S lib32-libpipewire
+sudo pacman -Sy lib32-libpipewire
+paru -S boscaceoil
+clear
+clear
+sudo pacman -S lib32-libpipewire--overwrite '*'
+sudo pacman -S lib32-libpipewire --overwrite '*'
+clear
+paru -S
+sudo pacman -Syu pipewire --overwrite '*'
+paru -S boscaceoil
+clear
+exit
+sudo pacman -S lib32-libpipewire-jack lib32-pipewire lib32-libpulse --override '*'
+sudo pacman -S lib32-libpipewire-jack lib32-pipewire lib32-libpulse --overwrite '*'
+sudo pacman -S lib32-pipewire lib32-libpulse --overwrite '*'
+sudo pacman -S lib32-pipewire-jack
+sudo pacman -S lib32-pipewire-jack --overwrite '*'
+clear
+clear
+ls
+clear
+lah
+clear
+ls
+clear
+lah
+mkdir Youtubeclear
+clear
+mkdir Content
+cd Content
+clear
+ls
+clear
+mkdir audio
+clear
+ls
+mv ../chadar-mood-slang-hindi.mp3 .
+ls
+clear
+ls
+mv chadar-mood-slang-hindi.mp3 audio
+clear
+ls
+clear
+exit
+sudo pacman -Sy lib32-alsa-plugins
+sudo pacman -Ss perl | grep libww
+clear
+exit
+sudo pacman -Sy lib32-alsa-plugins --overwrite '*'
+sudo pacman -Sy lib32-libpulse alsa-plugins wine --overwrite '*'
+sudo pacman -Sy gst-libav gst-plugins-bad gst-pugins-base gst-plugins-base-libs gst-plugins-good--overwrite '*'
+sudo pacman -Sy gst-libav gst-plugins-bad gst-pugins-base gst-plugins-base-libs gst-plugins-good --overwrite '*'
+sudo pacman -Sy gst-libav gst-plugins-bad gst-plugins-base gst-plugins-base-libs gst-plugins-good --overwrite '*'
+clear
+sudo pacman -S perl-libww --overwrite '*'
+sudo pacman -S perl-libwww --overwrite '*'
+clear
+exit
+paru -S boscaceoil
+paru -S boscaceoil
+clear
+paru -S boscaceoil
+paru -S boscaceoil
+clear
+exit
+clear
+paru -Ss boscaceoil
+paru -S boscaceoil-blue-bin
+paru -S boscaceoil-blue-bin --overwrite '*'
+clear
+z .config/nvim
+ls
+cd ..
+cat qtile/colorscheme.py 
+clear
+exit
+paru -S xlibre
+paru -Ss xlibre
+clear
+sudo pacman -Ss xlibre
+sudo pacman -S xlibre
+sudo pacman -Ss xlibre
+clear
+paru -Ss xlibre
+clar
+exit
+paru -Ss pcmanfm
+paru -S pacmanfm
+paru -S pcmanfm
+sudo pacman -S gvfs xarchiver nwg-look
+sudo pacman -S gvfs xarchiver nwg-look --overwrite '*'
+sudo pacman -S cpio arj lhasa lrzip lzip lzop unarj zip gvfs-nfs gvfs-afc gvfs-dnssd gvfs-goa gvfs-gphoto2 gvfs-mtp gvfs-onedrive gvfs-smb gvfs-wsdd
+sudo pacman -S cpio arj lhasa lrzip lzip lzop unarj zip gvfs-nfs gvfs-afc gvfs-dnssd gvfs-goa gvfs-gphoto2 gvfs-mtp gvfs-onedrive gvfs-smb gvfs-wsdd --overwrite '*'
+clear
+exit
+paru -Ss gruvbox-material
+paru -S gruvbox-materail-gtk-theme-git
+paru -S gruvbox-material-gtk-theme-git
+paru -S gruvbox-material-gtk-theme-git -overwrite '*'
+paru -S gruvbox-material-gtk-theme-git
+clear
+exit
+paru -Ss gruvbox-material
+paru -S gruvbox-material-icon-theme-git
+paru -Rcns nautilus
+paru -Rcns nautilus
+paru -Ss nautilus
+sudo pacman -Ss nautilus
+sudo pacman -Rcns nautilus --overwrite '*'
+sudo pacman -Ss nautilus
+sudo pacman -S nautilus
+sudo pacman -S nautilus --overwrite '*'
+sudo pacman -Rcns nautilus
+sudo pacman -Ss xdg-user
+sudo pacman -S xdg-user-dirs
+clear
+exit
+	setxkbmap -option caps:escape &
+tldr pkgit
+pcmanfm 
+pcmanfm
+paru -Ss red eclipse
+paru -Ss red | grep eclipse
+paru -S redeclipse-bin
+clear
+paru -Ss mindustry
+paru -S mindustry-git
+paru -S mindustry-git --overwrite '*'
+paru -Rcns superfile
+paru -Ss superfile
+clear
+spf
+clear
+sudo pacman -Sy superfile --overwrite '*'
+clear
+sudo pacman -Rcns superfile
+clear
+spf
+clear
+exit
+paru -S inkscape
+paru -Ss inkscape
+clear
+paru -Ss inkscape
+clear
+sudo pacman -S inkscape
+sudo pacman -S inkscape --overwrite '*'
+clear
+playerctl
+clear
+pacman -S playerctl
+sudo pacman -Ss playerctl
+paru -S playerctl 
+clear
+exit
+playerctl
+clear
+exit
+sudo pacman -Ss python | grep mpris
+sudo pacman -S python-mpris2
+sudo pacman -S python-mpris2 --overwrite '*'
+clear
+exie
+exit
+lmsensors
+sensor
+clear
+sensors
+clear
+exit
+playerctl 
+playerctl -a
+playerctl -a --help
+clear
+playerctl -a --help
+playerctl -a play
+playerctl -a metadata
+playerctl -a pause
+playerctl -a play
+clear
+exit
+playerctl
+playerctl metadata
+clear
+exit
+sudo pacman -Ss dbus-fast
+sudo pacman -S python-dbus-fast
+sudo pacman -S python-dbus-fast --overwrite '*'
+clear
+exit
+sudo pacman -S python-dbus-next
+clear
+exit
+playerctl pause
+playerctl start
+clear
+playerctl start
+playerctl -a start
+clear
+playerctl --help
+sudo pacman -S playerctl play
+playerctl metadata
+qtile check
+clear
+exit
+qtile --version
+python -c "from libqtile.widget import Mpris2; print(Mpris2.__module__); print(Mpris2.defaults)"
+python -c "from libqtile.widget import Mpris2; print(Mpris2.__module__); print(Mpris2.defaults)" | xsel --clipboard
+qtile check
+busctl --user list | grep org.mpris.MediaPlayer2
+busctl --user list | grep -i mpris
+busctl --user list | grep -i mpris | xsel --clipboard
+dbus-monitor --session "type='method_call',interface='org.freedesktop.DBus',member='AddMatch'"
+python -c "import inspect; from libqtile.widget.mpris2widget import Mpris2; print(inspect.getsource(Mpris2))"
+python -c "import inspect; from libqtile.widget.mpris2widget import Mpris2; print(inspect.getsource(Mpris2))" | xsel --clipboard
+sudo doas
+clear
+qutebrowser
+qutebrowser 
+sudo pacman -Ss qt6 | grep base
+sudo pacman -S qt6-base
+sudo pacman -S qt6-base --overwrite '*'
+sudo pacman -S qt6-full --overwrite '*'
+sudo pacman -S qt6-
+sudo pacman -Ss qt6-
+sudo pacman -S qt6
+clear
+qutebrowser
+qutebrowser | xsel --clipboard
+qutebrowser | xsel --clipboard
+qutebrowser | xsel --clipboardclear
+sudo pacman -Ss qt-webeingine
+sudo pacman -Ss webengine
+sudo pacman -Syu qutebrowser python-pyqt6 python-pyqt6-webengine qt6-base qt6-webengine --verwrite '*'
+sudo pacman -Syu qutebrowser python-pyqt6 python-pyqt6-webengine qt6-base qt6-webengine --overwrite '*'
+sudo pacman -Sy qutebrowser python-pyqt6 python-pyqt6-webengine qt6-base qt6-webengine --overwrite '*'
+cd .config
+cd qutebrowser/
+ls
+clear
+ls
+nvim config.py 
+cd .config
+clear
+ls
+qutebrowser 
+ps -eo pid,rss,comm,args --sort=-rss | grep -E 'firefox|librewolf' | head -20
+clear
+ps -eo pid,rss,comm,args --sort=-rss | grep -E 'firefox|librewolf' | head -20 | xsel --clipboard
+free -h
+free -h | xsel --clipboard
+ps -p 841053 -o pid,rss,vsz,comm | xsel --clipboard
+tldr tar
+ls
+tar czf memory-report-.json.gz test/
+cd test
+ls
+clear
+ls
+tar xzf memory-report-.json.gz test/
+tar xzf memory-report.json.gz test/
+ls
+tar xzf memory-report.json.gz
+ls
+clear
+bat memory-report.json | xsel --clipboard
+grep WebExtensions memory-report.json | xsel --clipboard
+ps -p 841053 -o pid,rss,stat,comm
+ps -p 841053 -o pid,rss,stat,comm | xsel --clipboard
+ps -p 841053 -o pid,rss,stat,comm | xsel --clipboard
+ps -p 841053 -o pid,rss,stat,comm | xsel --clipboard
+clear
+ps -aux | grep webextensions
+ps
+ps -aux
+ps -aux > test
+grep webextensions test
+grep WebExtensions test
+rm -rf test
+clear
+ls
+rm -rf memory-report.json memory-report.json*
+clear
+ls
+exit
+ls
+rm -rf blog*
+rm -rf Blog*
+clear
+exizt
+suod pacman -S qutebrowser --overwrite '*'
+sudo pacman -S qutebrowser --overwrite '*'
+sudo pacman -S qutebrowser --overwrite '*'
+sudo pacman -S python-adblock qt6-tools pdfjs-legacy
+sudo pacman -S python-adblock qt6-tools pdfjs-legacy --overwrite '*'
+sudo pacman -S clang --overwrite '*'
+paru -S openmp
+paru -S openmp --overwrite '*'
+paru -S offload --overwrite '*'
+paru -S cuda hsa-rocr --overwrite '*'
+paru -S cuda hsa-rocr --overwrite '*'
+sudo pacman -S gdb nvidia-utils nvidia-compute nsight-systems rdma-core --overwrite '*'
+sudo pacman -S gdb nvidia-utils nsight-systems rdma-core --overwrite '*'
+sudo pacman -Ss nvidia-dkms
+sudo pacman -Ss nvidia-dkms | grep utils
+sudo pacman -Ss dkms | grep utils
+paru -S dkms | grep utils
+sudo pacman -Ss dkms | grep utils
+sudo pacman -S gdb nvidia-utils nsight-systems rdma-core --overwrite '*'
+clear
+clear
+	setxkbmap -option caps:escape &
+cd qtile/librewolf/librewolf
+ls
+cd qtile/mozilla/librewolf
+ls
+cd .cofnig
+ls
+cd .config/librewolf
+ls
+cd librewolf/
+ls
+cd 95v8sppd.default-default/
+ls
+clear
+ls
+cd chrome
+nvim userChrome.css 
+paru -Ss min | grep browser
+paru -Ss waterfox
+sudo pacman- S waterfox
+sudo pacman -S waterfox
+sudo pacman -S speech-dispatcher hunspell-dictionary
+sudo pacman -S speech-dispatcher hunspell-dictionary --overwrite '*'
+sudo pacman -S speech-dispatcher hunspell-dictionary --overwrite '*'
+fzf
+cd .config
+fzf
+clear
+cd mozilla
+ls
+cd midori
+ls
+clear
+exit
+z lirbewolf
+ls
+z librewo
+ls
+cd 95v8sppd.default-default/
+ls
+cd chrome
+ls
+nvim
+clear
+cp * ~/.waterfox/SwmVvWLH.Profile\ 3/chrome/
+cd .waterfox
+ls
+cd SwmVvWLH.Profile\ 3/
+ls
+clear
+ls
+mkdir chrome
+sudo nvim /etc/X11/xorg.conf.d/30-touchpad.conf
+clear
+exit
+cd .waterfox
+ls
+cd SwmVvWLH.Profile\ 3/chrome
+ls
+nvim userContent.css 
+sudo nvim /etc/X11/xorg.conf.d/00-keyboard.conf
+clear
+exit
+xprop | fzf
+exit
+xprop fzf
+xprop | fzf
+exit
+clear
+exit
+wm_class 
+clear
+xprop | grep class
+xprop | grep class
+xprop | grep -i class
+xprop | grep -i wm_class
+clear
+exit
+xprop | grep -i wm_name
+clear
+exit
