@@ -1,6 +1,6 @@
 #!/usr/bin/env sh
 
-. "$SCRIPTS/tmux.sh"
+# . "$SCRIPTS/tmux.sh"
 . "$SCRIPTS/autoswitch_env.sh"
 . "$SCRIPTS/gh.sh"
 . "$SCRIPTS/nightlight.sh"
