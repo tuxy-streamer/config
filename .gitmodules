@@ -1,3 +1,6 @@
 [submodule "nvim"]
 	path = nvim
 	url = https://github.com/tuxy-streamer/minvim
+[submodule "emacs"]
+	path = emacs
+	url = https://github.com/tuxy-streamer/minmacs
