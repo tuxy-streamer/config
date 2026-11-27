@@ -1,0 +1,21 @@
+#+title: Dashboard
+#+subtitle: Config dashboard
+#+description: My GNU+Linux config files for various applications
+#+category: Config
+
+A collection of my personal Linux configurations.
+
+[[Desktop Environment]] | [[Terminal]] | [[Development]] | [[System]] | [[Applications]]
+
+* TODO Desktop Environment
+
+* TODO Terminal
+
+* Development
+[[file:emacs/minmacs.org][Emacs]] - A very minimal and fast emacs config with only the defaults
+
+* System
+
+[[file:bashrc.org][Bashrc]] - A bashrc with special scripts.
+
+* Applications
