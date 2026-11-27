@@ -34,6 +34,19 @@ gruvbox = {
     "white": "#a89984",
 }
 
+koda = {
+    "background": "#282828",
+    "foreground": "#dfbf8e",
+    "red": "#ea6962",
+    "green": "#a9b665",
+    "yellow": "#d8a657",
+    "orange": "#e78a4e",
+    "blue": "#7daea3",
+    "magenta": "#d3869b",
+    "cyan": "#89b482",
+    "white": "#d4be98",
+}
+
 kanagawa_dark = {
     "background": "#1f1f28",
     "foreground": "#dcd7ba",
@@ -48,12 +61,41 @@ kanagawa_dark = {
 
 koda = {
     "background": "#101010",
-    "foreground": "#ffffff",
-    "red": "#ff5733",
-    "green": "#86cd82",
+    "foreground": "#b0b0b0",
+    "red": "#701516",
+    "green": "#14ba19",
     "yellow": "#d9ba73",
-    "blue": "#b3b3b3",
+    "blue": "#458ee6",
     "magenta": "#f2a4db",
     "cyan": "#5abfb5",
-    "white": "#a5adce",
+    "white": "#ffffff",
+    "orange": "#ff5733",
+    "pink": "#f2a4db",
+}
+
+quiet = {
+    "background": "#000000",
+    "foreground": "#dadada",
+    "red": "#d7005f",
+    "green": "#00af5f",
+    "yellow": "#d78700",
+    "blue": "#0087d7",
+    "magenta": "#d787d7",
+    "cyan": "#00afaf",
+    "white": "#dadada",
+    "orange": "#d78700",
+    "pink": "#d787d7",
+}
+
+modus_vivendi = {
+    "background": "#000000",
+    "foreground": "#ffffff",
+    "red": "#ff5f59",
+    "green": "#44bc44",
+    "yellow": "#d0bc00",
+    "blue": "#2fafff",
+    "magenta": "#feacd0",
+    "cyan": "#00d3d0",
+    "white": "#ffffff",
+    "pink": "#d09dc0",
 }

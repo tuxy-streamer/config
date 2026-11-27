@@ -12,18 +12,22 @@ touchpad_setup() {
 }
 
 gsettings set org.gnome.desktop.interface color-scheme "prefer-dark" &
-dunst &
-otd-daemon &
-syncthing &
-blanket &
-foot --server &
 
 [[ "$XDG_SESSION_TYPE" == wayland ]] && \
 	awww-daemon & \
 	awww img "$HOME"/wallpapers/101010.png
+	foot --server &
+	hypridle &
 [[ "$XDG_SESSION_TYPE" == x11 ]] && \
 	touchpad_setup & \
-	feh --bg-fill --borderless "$HOME"/wallpapers/101010.png & \
-	setxkbmap -option caps:escape & \
+	feh --bg-fill --borderless "$HOME"/wallpapers/rainy-day-reading-corner.png & \
+	setxkbmap -option caps:ctrl & \
 	picom &
-hypridle &
+
+dunst &
+otd-daemon &
+otd-gui &
+blanket &
+easyeffects &
+udiskie &
+emacs --daemon &

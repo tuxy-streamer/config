@@ -8,10 +8,7 @@ plugins=equalizer#0
 visiblePage=pluginsPage
 visiblePlugin=equalizer#0
 
-[Style]
-forceBreezeTheme=false
-
 [Window]
-height=1046
+height=1051
 reducePluginsListControls=true
 width=956

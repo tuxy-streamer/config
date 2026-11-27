@@ -1,0 +1,484 @@
+#+title: Bashrc
+#+subtitle: My bashrc
+#+description: A bashrc with special scripts
+#+category: Config
+#+property: header-args :tangle "~/.bashrc"
+
+* Table Of Contents                                                     :toc:
+- [[#shebang][SheBang]]
+- [[#options][Options]]
+- [[#env][ENV]]
+  - [[#variables][Variables]]
+  - [[#history][History]]
+  - [[#locale][Locale]]
+  - [[#language-path-exports][Language path exports]]
+    - [[#pnpm][PNPM]]
+    - [[#go][Go]]
+    - [[#python][Python]]
+  - [[#applications][Applications]]
+    - [[#wine][Wine]]
+    - [[#starship][Starship]]
+    - [[#clipmenu][Clipmenu]]
+    - [[#zoxide][Zoxide]]
+    - [[#hledger][Hledger]]
+- [[#aliases][Aliases]]
+- [[#scripts][Scripts]]
+  - [[#github-cli][Github Cli]]
+  - [[#chtsh][Cht.sh]]
+  - [[#history-1][History]]
+  - [[#python-venv-toggle][Python venv toggle]]
+  - [[#arch-setup][Arch Setup]]
+  - [[#theme-switcher][Theme Switcher]]
+  - [[#unsure-code][Unsure Code]]
+    - [[#powermenu][Powermenu]]
+    - [[#rename-docs][Rename Docs]]
+
+* SheBang
+
+#+begin_src bash
+  #!/usr/bin/env bash
+#+end_src
+
+* Options
+
+#+begin_src bash
+  # Options
+  set -o posix
+  if [ -f /usr/share/bash-completion/bash_completion ]; then
+      source /usr/share/bash-completion/bash_completion
+      bind '"\t": complete'
+  fi
+#+end_src
+
+* ENV
+
+Environment Variables to setup default exports, paths.
+
+** Variables
+
+#+begin_src bash
+  # ENV
+  export CONFIG="$HOME/.config"
+  export EXT_STORAGES="/run/media/tuxy"
+  export NOTES="$EXT_STORAGE/notes"
+#+end_src
+
+** History
+
+#+begin_src bash
+  # History
+  export HISTFILE="$CONFIG/shell_history"
+  export HISTSIZE=-1
+  export HISTFILESIZE=-1
+#+end_src
+
+** Locale
+
+#+begin_src bash
+  # Locale
+  export LANG=en_IN.UTF-8
+  export LC_ALL=en_IN.UTF-8
+#+end_src
+
+** Language path exports
+
+#+begin_src bash
+  # Language path exports
+#+end_src
+
+*** PNPM
+
+#+begin_src bash
+    # pnpm
+    export PNPM_HOME="$HOME/.local/share/pnpm"
+    case ":$PATH:" in
+    ,*":$PNPM_HOME:"*) ;;
+    ,*) PATH="$PNPM_HOME:$PATH" ;;
+    esac
+    export PATH
+#+end_src
+
+*** Go
+
+  #+begin_src bash
+    # go
+    export PATH="$HOME/go/bin:$PATH"
+#+end_src
+
+*** Python
+
+#+begin_src bash
+    # python
+    # uv
+    export PATH="/home/tuxy/.local/share/../bin:$PATH"
+    # pyenv
+    export PATH="$CONFIG/pyenv/bin:$PATH"
+    # if command -v pyenv >/dev/null 2>&1; then
+    #   # pyenv detects shell from environment, but guard just in case
+    #   eval "$(pyenv init --path)"
+    #   eval "$(pyenv init -)"
+    # fi
+    export PYTHON_ENV_ACTIVATE=false
+#+end_src
+
+** Applications
+
+*** Wine
+
+#+begin_src bash
+# Application config move to .config
+export WINEPREFIX="$CONFIG/wine"
+export W3M_DIR="$CONFIG/wine"
+#+end_src
+
+*** Starship
+
+#+begin_src bash
+# starship
+eval "$(starship init bash)"
+#+end_src
+
+*** Clipmenu
+
+#+begin_src bash
+# clipmenu
+export CM_LAUNCHER=rofi
+#+end_src
+
+*** Zoxide
+
+#+begin_src bash
+# zoxide
+eval "$(zoxide init bash)"
+#+end_src
+
+*** Hledger
+
+#+begin_src bash
+# Hledger
+export LEDGER_FILE="$NOTES/main.journal"
+#+end_src
+
+* Aliases
+
+#+begin_src bash
+# alias
+alias lah='ls -lah --group-directories-first --color=always'
+alias rm='rm -I --preserve-root'
+alias cp='cp -i'
+alias mv='mv -i'
+alias mkdir='mkdir -p'
+alias wm_class='xprop | grep -i wm_class'
+alias wm_name='xprop | grep -i wm_nam'
+#+end_src
+
+* Scripts
+
+** Github Cli
+
+#+begin_src bash
+# Github Cli
+ghrd(){
+      selected=$(gh repo list | awk '{print $1}' | fzf)
+      gh repo delete "$selected" --yes
+}
+
+ghrc(){
+      selected=$(gh repo list | awk '{print $1}' | fzf)
+      gh repo clone "$selected"
+}
+#+end_src
+
+** Cht.sh
+
+#+begin_src bash
+# Cht.sh
+cht(){
+    selected_lang=$(curl cht.sh/:list | fzf)
+    list_topic=$(curl cht.sh/"$selected_lang"/:list)
+    [ -n "$list_topic" ] || curl cht.sh/"$selected_lang" | less -R && return
+    selected_topic=$(echo "$list_topic" | fzf)
+    curl cht.sh/"$selected_lang"/"$selected_topic" | less -R
+}
+#+end_src
+
+** History
+
+#+begin_src bash
+# History
+clear_unwanted_history(){
+    sed -i '/clear/d' "$HISTFILE"
+    sed -i '/exit/d' "$HISTFILE"
+}
+#+end_src
+
+** Python venv toggle
+
+#+begin_src bash
+# Python venv toggle
+cd() {
+    builtin cd "$@" || return 1
+    [ -d ".venv" ] && [ -z "$VIRTUAL_ENV" ] && . .venv/bin/activate && echo "Activated python .venv"
+    [ ! -d ".venv" ] && [ -n "$VIRTUAL_ENV" ] && type deactivate >/dev/null 2>&1 && deactivate && echo "Deactivated python .venv"
+	return 0
+}
+
+z() {
+    dir=$(zoxide query "$@")
+	cd "$dir" || return 1
+	return
+}  
+#+end_src
+
+** Arch Setup
+
+#+begin_src bash
+# Arch Setup
+logdir="$HOME/log/"
+[ -d "$logdir" ] || mkdir "$logdir"
+lang_js="nodejs npm pnpm bun prettier"
+lang_go="go"
+lang_rust="rustup cargo"
+lang_python="uv pyenv"
+db="postgreql mongodb"
+terminal="xterm foot foot-terminfo"
+pack_zathura="zathura zathura-pdf-mupdf tesseract-data-eng"
+pack_hypr="hyprland uwsm hypridle hyprlock hyprsunset hyprshot awww satty"
+pack_retroarch="retroarch retroarch-assets-glui retroarch-assets-ozone retroarch-assets-xmb libretro-overlays libretro-shaders gamemode"
+pack_doc="wikiman arch-wiki-docs tealdeer"
+env="$pack_hypr ripgrep fd neovim github-cli lazygit rofi tmux dunst qtile ly"
+system_util="$pack_zathura bat fzf starship zoxide networkmanager btop sc-im tealdeer bleachbit preload dua"
+emulator="$pack_retroarch eden emulationstation-de"
+
+check_permission() {
+	[ "$(id -u)" -ne 0 ] && echo "This script must be run as root." && return
+}
+
+noconfirm_pacman="pacman --noconfirm"
+
+chaotic_aur() {
+	sudo pacman-key --recv-key 3056513887B78AEB --keyserver keyserver.ubuntu.com </dev/tty 2>&1 | tee -a "$logdir/$logfile"
+	sudo pacman-key --lsign-key 3056513887B78AEB </dev/tty 2>&1 | tee -a "$logdir/$logfile"
+	sudo $noconfirm_pacman -U 'https://cdn-mirror.chaotic.cx/chaotic-aur/chaotic-keyring.pkg.tar.zst' </dev/tty 2>&1 | tee -a "$logdir/$logfile"
+	sudo $noconfirm_pacman -U 'https://cdn-mirror.chaotic.cx/chaotic-aur/chaotic-mirrorlist.pkg.tar.zst' </dev/tty 2>&1 | tee -a "$logdir/$logfile"
+	printf 'Success: Chaotic aur key signed\n' | tee -a "$logdir/$logfile"
+	grep -q '^\s*\[chaotic-aur\]' /etc/pacman.conf ||
+		printf '[chaotic-aur]\nInclude = /etc/pacman.d/chaotic-mirrorlist\n' | sudo tee -a /etc/pacman.conf >/dev/null
+	printf 'Success: Chaotic aur added to pacman.conf\n' | tee -a "$logdir/$logfile"
+}
+
+aur_setup() {
+	logfile="aur_setup_$(date -u +%Y-%m-%dT%H:%M:%S).log"
+	touch "$logdir/$logfile" | tee -a "$logdir/$logfile"
+	printf 'Success: Created log file %s/%s\n' "$logdir" "$logfile" | tee -a "$logdir/$logfile"
+	chaotic_aur
+	sudo $noconfirm_pacman -Syu | tee -a "$logdir/$logfile"
+	command -v paru >/dev/null 2>&1 && printf 'Success: Found ' | tee -a "$logdir/$logfile" ||
+		sudo $noconfirm_pacman -S paru | tee -a "$logdir/$logfile"
+}
+
+zmk_setup() {
+	uv tool install zmk
+	sudo noconfirm_pacman -Sy zmk-studio-bin
+}
+#+end_src
+
+** Theme Switcher
+
+#+begin_src bash
+# Theme Switcher
+theme_colors() {
+	theme="$1"
+	case "$theme" in
+	kanagawa)
+		theme_color_bg=dcd7ba
+		theme_color_fg=1f1f28
+		echo "$theme_color_bg $theme_color_fg"
+		;;
+	gruvbox)
+		theme_color_bg=fbf1c7
+		theme_color_fg=282828
+		echo "$theme_color_bg $theme_color_fg"
+		;;
+	gruvbox-material)
+		theme_color_bg=d4be98
+		theme_color_fg=282828
+		echo "$theme_color_bg $theme_color_fg"
+		;;
+	everforest)
+		theme_color_bg=a7c080
+		theme_color_fg=272e33
+		echo "$theme_color_bg $theme_color_fg"
+		;;
+	catppuccin-mocha)
+		theme_color_bg=b4befe
+		theme_color_fg=1e1e2e
+		echo "$theme_color_bg $theme_color_fg"
+		;;
+	alabaster)
+		theme_color_bg=777777
+		theme_color_fg=323738
+		echo "$theme_color_bg $theme_color_fg"
+		;;
+	nord)
+		theme_color_bg=81a1c1
+		theme_color_fg=2e3440
+		echo "$theme_color_bg $theme_color_fg"
+		;;
+	onedark)
+		theme_color_bg=abb2bf
+		theme_color_fg=282c34
+		echo "$theme_color_bg $theme_color_fg"
+		;;
+	dracula)
+		theme_color_bg=bd93f9
+		theme_color_fg=282a36
+		echo "$theme_color_bg $theme_color_fg"
+		;;
+	solarized)
+		theme_color_bg=a57705
+		theme_color_fg=002b36
+		echo "$theme_color_bg $theme_color_fg"
+		;;
+	koda)
+		theme_color_bg=101010
+		theme_color_fg=ffffff
+		echo "$theme_color_bg $theme_color_fg"
+		;;
+	base16-black-metal-marduk)
+		theme_color_bg=000000
+		theme_color_fg=c1c1c1
+		;;
+	*)
+		echo "Invalid selection: $selected"
+		exit 1
+		;;
+	esac
+}
+
+hypr_theme_switcher() {
+	theme="$1"
+	set -- "$(theme_color "$theme")"
+	bg_color=$1
+	accent_color=$2
+	old_line_1="col.active_border = rgb(.*)"
+	old_line_2="col.inactive_border = rgb(.*)"
+	new_line_1="col.active_border = rgb($bg_color)"
+	new_line_2="col.inactive_border = rgb($accent_color)"
+
+	sed -i "s|$old_line_1|$new_line_1|" "$CONFIG/hypr/conf/general.conf"
+	sed -i "s|$old_line_2|$new_line_2|" "$CONFIG/hypr/conf/general.conf"
+}
+
+kitty_theme_switcher() {
+	new_line="include $1.conf"
+	old_line="include .*\.conf"
+
+	sed -i "s|^$old_line|$new_line|" "$CONFIG"/kitty/kitty.conf
+}
+
+rofi_theme_switcher() {
+	theme="$1"
+	set -- "$(theme_color "$theme")"
+	bg_color=$1
+	accent_color=$1
+	old_line_1="    bg0:				.*;"
+	old_line_2="    fg0:				.*;"
+	new_line_1="    bg0:				#$bg_color;"
+	new_line_2="    fg0:				#$accent_color;"
+
+	sed -i "s|^$old_line_1|$new_line_1|" "$CONFIG"/rofi/colors.rasi
+	sed -i "s|^$old_line_2|$new_line_2|" "$CONFIG"/rofi/colors.rasi
+}
+
+dunst_theme_switcher() {
+	old_line="foreground = \".*\""
+	new_line=""
+
+	sed -i "s|^$old_line|$new_line|g" "$CONFIG"/dunst/dunstrc
+}
+
+nvim_theme_switcher() {
+	theme="$1"
+	old_line="vim.cmd(\"colorscheme .*\")"
+	new_line="vim.cmd(\"colorscheme $theme\")"
+
+	sed -i "s|^$old_line|$new_line|g" "$CONFIG"/nvim/lua/tuxy.lua
+}
+
+qtile_theme_switcher() {
+	theme="$1"
+	old_line="from colorscheme import .*"
+	new_line="from colorscheme import $theme"
+	sed -i "s|^$old_line|$new_line|g" "$CONFIG"/qtile/config.py
+	old_line="COLORSCHEME = .*"
+	new_line="COLORSCHEME = $theme"
+	sed -i "s|^$old_line|$new_line|g" "$CONFIG"/qtile/config.py
+}
+
+# TODO: Implement GTK Theme switching
+# gtk_theme_switcher(){
+#
+# }
+
+theme_switch_launcher() {
+	themes="gruvbox gruvbox-material nord onedark kanagawa everforest dracula catppuccin-mocha alabaster solarized koda base16-black-metal-marduk"
+	selected=$(printf "%s\n" $themes | sort | rofi -dmenu)
+	[ -n "$selected" ] && echo " $theme " | grep -q " $selected " && theme_switcher "$selected"
+}
+
+theme_switcher() {
+	theme="$1"
+	hypr_theme_switcher "$theme"
+	kitty_theme_switcher "$theme"
+	rofi_theme_switcher "$theme"
+	nvim_theme_switcher "$theme"
+}
+#+end_src
+
+** Unsure Code
+
+*** Powermenu
+
+#+begin_src bash
+  #powermenu(){
+  #    power_menu_items="shutdown reboot login logout sleep hibernate"
+  #    selected=$( printf "%s\n" $power_menu_items | sort | rofi -dmenu)
+  #    [ -n "$selected" ] || return
+  #	case "$selected" in
+  #		"shutdown")
+  #			poweroff
+  #			;;
+  #		"reboot")
+  #			poweroff --reboot
+  # 			;;
+  # 		"login")
+  # 			login
+  # 			;;
+  # 		"logout")
+  # 			logout
+  # 			;;
+  # 		"suspend")
+  # 			command ...
+  # 			;;
+  # 		"hibernate")
+  # 			command ...
+  # 			;;
+  # 	esac
+  # }
+#+end_src
+
+*** Rename Docs
+
+#+begin_src bash
+  # rename_doc(){
+  # 	filename=$1
+  # 	tag=$2
+  # 	newname=$3
+  # 	[ -n "$tag" ] && [ -z "$filename" ] || echo "Usage: rename_doc <filename> <tag> <newname>" && return 1
+  # 	[ -n "$newname" ] || newname="$filename"
+  # 	createdate=$(stat -c "%w" "$filename" | awk '{print $1}')
+  # 	extension=$(echo "$filename" | cut -d "." -f 2)
+  # 	mv "$filename" "$createdate-$tag-$newname.$extension"
+  # }
+#+end_src 

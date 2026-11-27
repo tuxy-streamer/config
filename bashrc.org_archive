@@ -1,0 +1,144 @@
+#    -*- mode: org -*-
+
+
+Archived entries from file /home/tuxy/.config/bashrc.org
+
+
+* Tmux
+:PROPERTIES:
+:ARCHIVE_TIME: 2026-11-27 Fri 07:12
+:ARCHIVE_FILE: ~/.config/bashrc.org
+:ARCHIVE_OLPATH: Scripts
+:ARCHIVE_CATEGORY: Config
+:END:
+
+#+begin_src bash
+tmux_startup() {
+	terminal="$1"
+	tmux new-session -ds temp_session && tmux run-shell "$HOME/.config/tmux/plugins/tmux-resurrect/scripts/restore.sh" && tmux kill-session -t temp_session
+	$terminal --class=code -e tmux a -t "$(awk 'END {print $2}' "$HOME/.config/tmux/resurrect-store/last")" &
+	$terminal --class=note -e tmux a -t "notes" &
+}
+
+tmux_open() {
+	selected=$1
+	[ -n "$selected" ] || return 1
+	session_name=$(basename "$selected")
+	tmux has-session -t "$session_name" 2>/dev/null &&
+		tmux attach -t "$session_name" ||
+		tmux new-session -c "$selected" -s "$session_name"
+}
+
+tmux_split() {
+	direction=$1
+	cmd=$2
+	usage_msg="Usage: tmux_split <direction(h/v)> <cmd>"
+	echo "$direction"
+	echo "$cmd"
+	[ -n "$direction" ] || echo "$usage_msg" && return
+	[ -n "$cmd" ] || echo "$usage_msg" && return
+	[ "$direction" = "h" ] && tmux split-window -h
+	[ "$direction" = "v" ] && tmux split-window
+	tmux send "$cmd" Enter
+}
+
+[ -n "$BASH_VERSION" ] && {
+	bind -x "\"\C-a\": selected=\"\$(zoxide query --list | fzf --height=40%)\" && tmux_open \"\$selected\""
+	bind -x "\"\C-p\": selected=\"\$(find $HOME/Projects/repos -maxdepth 1 -mindepth 1 -type d | fzf)\" && tmux_open \"\$selected\""
+}
+#+end_src
+
+
+* Notes
+:PROPERTIES:
+:ARCHIVE_TIME: 2026-11-27 Fri 07:12
+:ARCHIVE_FILE: ~/.config/bashrc.org
+:ARCHIVE_OLPATH: Scripts
+:ARCHIVE_CATEGORY: Config
+:END:
+
+#+begin_src bash
+  create_note() {
+	name=$(exec </dev/null; rofi -dmenu -p 'Enter name:' </dev/null)
+	[ -n "$name" ] || return
+	touch "$NOTES/$name.md" && nvim "$NOTES/$name.md"
+}
+
+rename_note() {
+	old_name=$(find "$NOTES" -maxdepth 1 -mindepth 1 -type f | grep -v '.sc' | xargs -I {} basename {}  | cut -d '.' -f 1 | rofi -dmenu -p 'Select note:')
+	[ -n "$old_name" ] || return
+	new_name=$(exec </dev/null; rofi -dmenu -p 'Enter name:' </dev/null)
+	[ -n "$new_name" ] || new_name=$old_name
+	mv -- "$NOTES/$old_name.md" "$NOTES/$new_name.md"
+}
+
+delete_note() {
+	name=$(exec </dev/null; rofi -dmenu -p 'Enter name:' </dev/null)
+	[ -n "$name" ] || return
+	trash "$NOTES/$name.md"
+}
+
+open_note() {
+	name=$(find "$NOTES" -maxdepth 1 -mindepth 1 -type f | grep -v '.sc' | xargs -I {} basename {}  | cut -d '.' -f 1 | rofi -dmenu -p 'Select note:')
+	[ -n "$name" ] || return
+	win=$(tmux new-window -t Notes -P -F '#{window_index}')
+	tmux send-keys -t "Notes:$win" "nvim $name.md" Enter
+}
+
+note_manage() {
+	case "$1" in
+		create) create_note ;;
+		rename) rename_note ;;
+		delete) delete_note ;;
+		open)   open_note ;;
+	esac
+}
+
+note_manage_launcher() {
+	notes_menu_items='create rename delete open'
+	selected=$(printf '%s\n' $notes_menu_items | rofi -dmenu -p 'Notes:')
+	[ -n "$selected" ] || return
+	cd Notes || return
+	tmux has-session -t "Notes" 2>/dev/null || tmux new -s "Notes"
+	note_manage "$selected"
+}
+#+end_src
+
+* Organize
+:PROPERTIES:
+:ARCHIVE_TIME: 2026-11-27 Fri 07:21
+:ARCHIVE_FILE: ~/.config/bashrc.org
+:ARCHIVE_OLPATH: Scripts
+:ARCHIVE_CATEGORY: Config
+:END:
+
+#+begin_src bash
+#!/usr/bin/env sh
+
+replace_spaces() {
+  src_dir=$1
+  for file in "$src_dir"/*; do
+    [ -f "$file" ] || continue
+    base=${file##*/}
+    newbase=$(printf '%s' "$base" | tr ' ' '-')
+    [ "$base" = "$newbase" ] || mv -- "$file" "$src_dir/$newbase"
+  done
+}
+
+organize() {
+  src_dir=$1
+  replace_spaces "$src_dir"
+  for file in "$src_dir"/*; do
+    [ -f "$file" ] || continue
+    base=${file##*/}
+    ext=${base##*.}
+    if [ "$base" = "$ext" ]; then
+      target_dir="$src_dir/no_extension"
+    else
+      target_dir="$src_dir/$ext"
+    fi
+    [ -d "$target_dir" ] || mkdir -- "$target_dir"
+    mv -- "$file" "$target_dir/"
+  done
+}
+#+end_src

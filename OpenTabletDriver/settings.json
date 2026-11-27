@@ -1,5 +1,5 @@
 {
-  "Revision": "0.6.7",
+  "Revision": "0.6.8",
   "Profiles": [
     {
       "Tablet": "Huion H640P",
@@ -93,7 +93,7 @@
               "Value": false
             }
           ],
-          "Enable": true
+          "Enable": false
         },
         {
           "Path": "OpenTabletDriver.Plugin.NoiseReduction",
@@ -173,7 +173,7 @@
               "Value": 0.5
             }
           ],
-          "Enable": true
+          "Enable": false
         },
         {
           "Path": "MouseUtils.WindowsAcceleration.WindowsMouseAccelerationFilter",
@@ -481,6 +481,7 @@
         "WheelBindings": [],
         "DisablePressure": false,
         "DisableTilt": false,
+        "DisableRotation": false,
         "EnableDragBindings": false
       }
     }
