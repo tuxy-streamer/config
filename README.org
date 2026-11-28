@@ -8,12 +8,12 @@ A collection of my personal Linux configurations.
 [[Desktop Environment]] | [[Terminal]] | [[Development]] | [[System]] | [[Applications]]
 
 * TODO Desktop Environment
+[[file:qtile.org][Qtile]] - A minimal qtile config focusing on speed and emacs motions.
 
 * TODO Terminal
 
 * Development
-[[https://github.com/tuxy-streamer/minmacs/blob/master/minmacs.org][
-emacs]] - A very minimal and fast emacs config with only the defaults
+[[https://github.com/tuxy-streamer/minmacs/blob/master/minmacs.org][Emacs]] - A very minimal and fast emacs config with only the defaults.
 
 * System
 
